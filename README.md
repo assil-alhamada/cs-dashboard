@@ -1,29 +1,44 @@
 # CS Dashboard
 
-An interactive customer-service dashboard built with Python and Streamlit. Filter by channel and date, and every number and chart updates.
+An interactive customer-service dashboard built with Python and Streamlit. Upload a CSV of tickets, or explore the sample data.
 
-## What it shows
-- Tickets, CSAT, average handle time and the share of replies within SLA
-- Tickets per day
-- CSAT and average reply time by channel
-- Contact reasons, from most to least common
-- A results table per agent
+**Live app:** https://alhamada-cs-dashboard.streamlit.app
+
+## What it does
+- Accepts your own CSV, checks its columns, and reports how many invalid rows were skipped
+- Filters by channel and date, with an adjustable SLA target
+- Shows tickets, CSAT, average handle time and the share of replies within SLA
+- Points out the channel with the lowest CSAT
+- Breaks results down by channel, contact reason and agent
+
+## CSV format
+| Column | Meaning |
+|---|---|
+| Date | Ticket date, such as 2026-12-31 |
+| Channel | Instagram, Email and so on |
+| Agent | Agent name or ID |
+| Reason | Why the customer contacted you |
+| Reply_min | Minutes until the first reply |
+| Handle_min | Minutes spent handling the ticket |
+| CSAT | Customer rating from 1 to 5 |
+
+The app has a button to download an example file. Do not upload customer details or confidential company data.
 
 ## What the sample data reveals
-Overall, 93% of tickets were answered within SLA, which looks healthy. Filtering by channel shows a problem that the total hides:
+Overall, 93% of replies were within the 60-minute SLA, which looks healthy. Splitting by channel shows a problem that the total hides:
 
 | Channel | CSAT | Average reply time | Within SLA |
 |---|---|---|---|
 | Instagram | 84% | 23 min | 99% |
 | X | 75% | 25 min | 99% |
 | Email | 69% | 39 min | 93% |
-| TikTok | 48% | 54 min | 70% |
+| TikTok | 48% | 54 min | 72% |
 
 In this data, channels with slower replies have lower CSAT.
 
 ## Definitions
 - CSAT: share of tickets rated 4 or 5 out of 5
-- SLA: first reply within 60 minutes
+- SLA: first reply within the target time, 60 minutes by default
 
 ## How to run
 ```
@@ -36,4 +51,4 @@ streamlit run app.py
 ## Tech
 Python, Streamlit, pandas, Altair
 
-All data is randomly generated.
+All sample data is randomly generated.
