@@ -1,0 +1,2272 @@
+Date,Channel,Agent,Reason,Reply_min,Handle_min,CSAT,Within_SLA
+2026-10-24,X,Lina,Delivery,9,11.8,4,True
+2026-10-24,Email,Noor,App issue,57,6.7,4,True
+2026-10-24,Instagram,Yousef,Delivery,18,9.5,5,True
+2026-10-24,Instagram,Sara,Wrong item,43,5.9,4,True
+2026-10-24,Email,Ali,Delivery,59,12.5,5,True
+2026-10-24,Instagram,Lina,App issue,50,7.4,3,True
+2026-10-24,Email,Sara,App issue,73,10.7,5,False
+2026-10-24,TikTok,Ali,Delivery,51,10.3,4,True
+2026-10-24,X,Yousef,Delivery,32,5.1,4,True
+2026-10-24,Instagram,Yousef,Delivery,29,5.4,4,True
+2026-10-24,Instagram,Omar,Payment,37,13.7,3,True
+2026-10-24,Instagram,Ali,Payment,25,5.7,4,True
+2026-10-24,Email,Sara,App issue,37,9.2,4,True
+2026-10-24,TikTok,Ali,Wrong item,48,9.9,2,True
+2026-10-24,X,Noor,App issue,21,6.6,5,True
+2026-10-24,Instagram,Yousef,Return/Refund,12,10.9,5,True
+2026-10-24,Instagram,Ali,Wrong item,16,7.4,5,True
+2026-10-24,X,Lina,Return/Refund,19,10.7,4,True
+2026-10-24,Email,Omar,Return/Refund,32,8.3,5,True
+2026-10-24,Email,Sara,Delivery,67,9.9,4,False
+2026-10-24,X,Noor,Delivery,28,11.4,4,True
+2026-10-24,Email,Lina,App issue,54,11.9,3,True
+2026-10-24,TikTok,Yousef,Delivery,70,5.2,3,False
+2026-10-24,Instagram,Lina,App issue,2,9.0,5,True
+2026-10-24,Email,Ali,Return/Refund,55,5.7,3,True
+2026-10-24,Email,Omar,Wrong item,22,7.1,5,True
+2026-10-24,X,Yousef,Wrong item,35,8.1,3,True
+2026-10-24,X,Omar,Wrong item,21,15.0,4,True
+2026-10-24,Email,Omar,Delivery,4,11.1,5,True
+2026-10-24,Instagram,Omar,Wrong item,18,10.9,4,True
+2026-10-24,X,Sara,App issue,13,9.1,4,True
+2026-10-24,X,Sara,Delivery,60,7.1,3,True
+2026-10-25,Instagram,Noor,Delivery,29,6.4,5,True
+2026-10-25,X,Noor,Delivery,35,4.8,3,True
+2026-10-25,Email,Lina,Return/Refund,45,6.5,4,True
+2026-10-25,X,Yousef,Payment,25,8.7,5,True
+2026-10-25,TikTok,Sara,Return/Refund,63,7.8,4,False
+2026-10-25,Email,Yousef,Wrong item,34,6.0,4,True
+2026-10-25,Email,Omar,App issue,40,13.4,5,True
+2026-10-25,TikTok,Ali,Return/Refund,55,6.8,3,True
+2026-10-25,Instagram,Omar,Payment,17,10.9,5,True
+2026-10-25,Email,Omar,Return/Refund,34,9.4,3,True
+2026-10-25,Instagram,Ali,Return/Refund,10,9.9,5,True
+2026-10-25,TikTok,Lina,App issue,62,9.2,3,False
+2026-10-25,Email,Sara,Return/Refund,25,12.5,3,True
+2026-10-25,Email,Sara,Wrong item,32,7.4,3,True
+2026-10-25,Instagram,Omar,Return/Refund,38,7.7,3,True
+2026-10-25,Instagram,Lina,App issue,28,6.7,4,True
+2026-10-25,Instagram,Lina,Delivery,29,8.3,3,True
+2026-10-25,TikTok,Omar,Payment,65,8.4,3,False
+2026-10-25,X,Lina,App issue,21,10.8,5,True
+2026-10-25,TikTok,Omar,Return/Refund,54,9.3,4,True
+2026-10-25,Instagram,Yousef,Payment,17,10.9,4,True
+2026-10-25,Instagram,Yousef,App issue,25,11.2,4,True
+2026-10-25,TikTok,Lina,Wrong item,53,7.9,4,True
+2026-10-25,TikTok,Noor,Return/Refund,40,5.1,3,True
+2026-10-25,X,Omar,Payment,19,2.7,3,True
+2026-10-25,X,Noor,App issue,30,6.1,4,True
+2026-10-25,Instagram,Sara,Return/Refund,4,8.4,4,True
+2026-10-25,Email,Omar,Payment,38,11.9,4,True
+2026-10-25,X,Noor,Payment,23,7.5,4,True
+2026-10-25,Instagram,Yousef,Payment,2,9.0,4,True
+2026-10-25,Instagram,Sara,Wrong item,57,3.1,3,True
+2026-10-25,Email,Ali,Wrong item,24,9.8,5,True
+2026-10-25,X,Noor,App issue,25,6.0,4,True
+2026-10-25,Instagram,Lina,Return/Refund,19,6.0,5,True
+2026-10-25,Instagram,Lina,Wrong item,5,3.4,5,True
+2026-10-25,Email,Lina,Delivery,47,10.7,3,True
+2026-10-25,Instagram,Sara,App issue,24,12.7,4,True
+2026-10-26,Email,Lina,Wrong item,32,8.9,5,True
+2026-10-26,Instagram,Sara,Return/Refund,23,10.4,5,True
+2026-10-26,Email,Noor,Delivery,45,7.7,3,True
+2026-10-26,Instagram,Sara,Payment,19,11.6,4,True
+2026-10-26,Instagram,Noor,Return/Refund,36,6.5,4,True
+2026-10-26,Instagram,Omar,Payment,43,6.3,5,True
+2026-10-26,Instagram,Omar,Return/Refund,20,5.7,4,True
+2026-10-26,Email,Noor,Delivery,57,4.3,3,True
+2026-10-26,Instagram,Yousef,Payment,26,9.5,2,True
+2026-10-26,Instagram,Lina,App issue,24,2.8,4,True
+2026-10-26,Instagram,Noor,App issue,13,8.4,4,True
+2026-10-26,Email,Sara,Payment,34,6.9,4,True
+2026-10-26,X,Omar,App issue,54,9.1,3,True
+2026-10-26,X,Sara,Delivery,44,6.7,3,True
+2026-10-26,X,Sara,Payment,20,11.6,4,True
+2026-10-26,Email,Yousef,Return/Refund,30,6.1,3,True
+2026-10-26,Instagram,Sara,Payment,11,8.4,4,True
+2026-10-26,Instagram,Lina,Return/Refund,2,8.2,5,True
+2026-10-26,TikTok,Ali,Delivery,60,8.0,3,True
+2026-10-26,X,Ali,Payment,11,9.7,4,True
+2026-10-26,Instagram,Yousef,Delivery,24,7.0,3,True
+2026-10-26,Instagram,Noor,Return/Refund,26,9.8,4,True
+2026-10-26,Email,Yousef,Return/Refund,62,3.7,4,False
+2026-10-26,Email,Ali,Delivery,58,9.9,4,True
+2026-10-26,TikTok,Noor,Return/Refund,58,8.8,3,True
+2026-10-26,Email,Yousef,Delivery,19,5.8,4,True
+2026-10-26,Instagram,Lina,Delivery,23,4.2,5,True
+2026-10-26,Instagram,Noor,Delivery,2,11.7,5,True
+2026-10-26,Instagram,Lina,Wrong item,31,8.9,5,True
+2026-10-26,Instagram,Yousef,Delivery,29,6.1,4,True
+2026-10-26,Instagram,Lina,Delivery,18,8.8,4,True
+2026-10-26,Instagram,Ali,Return/Refund,28,9.2,4,True
+2026-10-26,X,Omar,Delivery,6,2.8,4,True
+2026-10-26,X,Omar,Delivery,3,6.0,4,True
+2026-10-26,Instagram,Lina,Delivery,17,6.2,5,True
+2026-10-26,Instagram,Noor,App issue,31,12.6,4,True
+2026-10-26,TikTok,Omar,Return/Refund,47,6.8,3,True
+2026-10-26,Instagram,Ali,Delivery,28,6.9,4,True
+2026-10-26,Email,Noor,Delivery,33,7.0,4,True
+2026-10-26,Instagram,Noor,Delivery,7,10.4,4,True
+2026-10-26,Instagram,Ali,Delivery,18,6.7,3,True
+2026-10-26,X,Ali,Delivery,28,7.3,4,True
+2026-10-26,Email,Omar,Payment,9,8.6,4,True
+2026-10-26,Instagram,Sara,Return/Refund,28,3.8,4,True
+2026-10-26,X,Noor,Return/Refund,33,4.6,4,True
+2026-10-26,Instagram,Ali,Delivery,19,9.4,4,True
+2026-10-26,Instagram,Omar,Return/Refund,22,6.0,5,True
+2026-10-26,Email,Sara,Return/Refund,26,6.9,4,True
+2026-10-26,Instagram,Omar,Wrong item,3,7.8,5,True
+2026-10-26,Email,Lina,Payment,51,5.1,4,True
+2026-10-26,Instagram,Yousef,Delivery,48,7.5,5,True
+2026-10-27,Instagram,Sara,Delivery,2,11.2,5,True
+2026-10-27,Instagram,Lina,App issue,25,10.0,4,True
+2026-10-27,TikTok,Sara,Delivery,24,11.4,5,True
+2026-10-27,X,Omar,Wrong item,28,5.0,3,True
+2026-10-27,X,Ali,Delivery,24,4.6,4,True
+2026-10-27,TikTok,Ali,Wrong item,71,5.6,3,False
+2026-10-27,Instagram,Omar,Return/Refund,22,4.9,4,True
+2026-10-27,Instagram,Yousef,App issue,42,6.8,3,True
+2026-10-27,Instagram,Ali,App issue,31,9.2,4,True
+2026-10-27,Instagram,Sara,Wrong item,2,5.1,4,True
+2026-10-27,Email,Sara,Return/Refund,24,5.5,3,True
+2026-10-27,Email,Omar,Delivery,34,9.8,4,True
+2026-10-27,TikTok,Lina,Wrong item,48,10.3,4,True
+2026-10-27,Instagram,Yousef,Payment,31,9.2,5,True
+2026-10-27,Instagram,Ali,Delivery,53,10.8,4,True
+2026-10-27,TikTok,Sara,App issue,68,4.5,2,False
+2026-10-27,Email,Ali,Delivery,46,3.4,5,True
+2026-10-27,Instagram,Noor,Payment,22,7.1,4,True
+2026-10-27,X,Yousef,App issue,32,4.3,5,True
+2026-10-27,TikTok,Sara,Delivery,39,5.0,5,True
+2026-10-27,Instagram,Noor,App issue,2,9.0,5,True
+2026-10-27,Email,Omar,Delivery,32,15.0,4,True
+2026-10-27,Instagram,Yousef,Payment,13,9.6,4,True
+2026-10-27,Instagram,Yousef,Delivery,6,11.4,2,True
+2026-10-27,Instagram,Ali,Wrong item,41,12.2,3,True
+2026-10-27,Instagram,Lina,Return/Refund,3,5.5,5,True
+2026-10-27,Instagram,Ali,Wrong item,33,7.8,4,True
+2026-10-27,Email,Sara,Delivery,30,10.1,5,True
+2026-10-27,Instagram,Ali,Delivery,23,7.8,4,True
+2026-10-27,Email,Ali,Delivery,25,12.8,4,True
+2026-10-27,Instagram,Omar,Wrong item,37,7.6,4,True
+2026-10-27,X,Sara,Return/Refund,26,7.5,4,True
+2026-10-27,X,Yousef,Wrong item,8,9.3,5,True
+2026-10-27,Instagram,Noor,App issue,10,4.5,5,True
+2026-10-28,X,Sara,Return/Refund,61,9.1,3,False
+2026-10-28,TikTok,Noor,Return/Refund,65,7.9,3,False
+2026-10-28,Instagram,Noor,Delivery,27,5.1,3,True
+2026-10-28,X,Yousef,Payment,39,8.6,4,True
+2026-10-28,TikTok,Sara,Delivery,71,6.9,3,False
+2026-10-28,Instagram,Sara,Payment,20,7.7,4,True
+2026-10-28,Instagram,Lina,App issue,17,8.2,4,True
+2026-10-28,TikTok,Omar,Return/Refund,44,7.3,4,True
+2026-10-28,Email,Sara,App issue,47,2.3,3,True
+2026-10-28,Instagram,Yousef,Payment,24,8.0,4,True
+2026-10-28,Instagram,Lina,Payment,29,8.3,3,True
+2026-10-28,Instagram,Omar,Payment,13,12.2,4,True
+2026-10-28,Email,Ali,App issue,59,6.9,3,True
+2026-10-28,Instagram,Noor,Delivery,2,7.3,5,True
+2026-10-28,Instagram,Noor,Delivery,9,8.9,4,True
+2026-10-28,Instagram,Omar,Payment,17,7.2,3,True
+2026-10-28,Instagram,Lina,Wrong item,20,6.3,5,True
+2026-10-28,Email,Omar,App issue,60,9.1,4,False
+2026-10-28,Instagram,Yousef,Delivery,42,7.3,5,True
+2026-10-28,Instagram,Yousef,Delivery,33,8.3,5,True
+2026-10-28,TikTok,Sara,Wrong item,76,3.1,4,False
+2026-10-28,Email,Yousef,Payment,49,6.6,4,True
+2026-10-28,Email,Lina,Return/Refund,49,8.5,3,True
+2026-10-28,Email,Yousef,Delivery,23,7.5,3,True
+2026-10-28,Instagram,Ali,Payment,14,7.6,4,True
+2026-10-29,Email,Yousef,Payment,54,11.3,2,True
+2026-10-29,Instagram,Omar,Return/Refund,22,6.1,4,True
+2026-10-29,TikTok,Sara,App issue,56,6.6,4,True
+2026-10-29,Instagram,Yousef,Return/Refund,10,6.2,5,True
+2026-10-29,Email,Sara,App issue,74,7.1,3,False
+2026-10-29,Instagram,Noor,Delivery,2,7.9,5,True
+2026-10-29,Email,Lina,Delivery,40,2.8,3,True
+2026-10-29,Instagram,Sara,Delivery,12,7.4,4,True
+2026-10-29,Instagram,Yousef,Payment,40,9.5,3,True
+2026-10-29,Instagram,Yousef,Delivery,30,4.5,4,True
+2026-10-29,X,Lina,Return/Refund,29,9.9,5,True
+2026-10-29,Email,Ali,Delivery,36,6.1,3,True
+2026-10-29,Instagram,Noor,Delivery,29,3.2,5,True
+2026-10-29,Instagram,Lina,Return/Refund,36,13.4,4,True
+2026-10-29,Email,Lina,Return/Refund,9,10.4,5,True
+2026-10-29,X,Noor,Delivery,20,6.0,4,True
+2026-10-29,X,Ali,Wrong item,29,10.3,5,True
+2026-10-29,X,Noor,Delivery,20,8.8,4,True
+2026-10-29,TikTok,Yousef,Wrong item,69,9.3,3,False
+2026-10-29,TikTok,Ali,App issue,43,12.1,3,True
+2026-10-29,Email,Lina,Wrong item,37,6.9,5,True
+2026-10-29,Instagram,Yousef,Wrong item,32,11.0,3,True
+2026-10-29,Instagram,Yousef,Payment,26,9.1,5,True
+2026-10-29,Email,Omar,Wrong item,39,9.9,3,True
+2026-10-29,TikTok,Ali,Delivery,38,10.0,5,True
+2026-10-29,TikTok,Sara,Payment,40,5.2,3,True
+2026-10-29,Instagram,Noor,App issue,17,5.0,4,True
+2026-10-29,Email,Lina,Return/Refund,23,5.9,5,True
+2026-10-29,Email,Yousef,Delivery,42,9.3,4,True
+2026-10-29,TikTok,Noor,Wrong item,71,8.6,4,False
+2026-10-29,Email,Omar,App issue,68,10.0,2,False
+2026-10-29,Email,Lina,Return/Refund,28,11.4,4,True
+2026-10-29,Instagram,Omar,Delivery,20,9.1,3,True
+2026-10-29,Email,Lina,Delivery,31,8.2,5,True
+2026-10-29,X,Yousef,App issue,61,6.6,3,False
+2026-10-29,Email,Lina,Return/Refund,46,7.2,4,True
+2026-10-29,Email,Lina,Wrong item,43,8.2,4,True
+2026-10-29,X,Ali,Delivery,5,9.3,5,True
+2026-10-29,Instagram,Ali,Delivery,26,12.2,4,True
+2026-10-29,TikTok,Yousef,Payment,68,6.3,3,False
+2026-10-29,Email,Yousef,App issue,43,9.8,3,True
+2026-10-29,TikTok,Ali,Wrong item,61,11.5,3,False
+2026-10-29,Instagram,Sara,Delivery,28,2.9,4,True
+2026-10-29,Instagram,Sara,Payment,11,8.9,4,True
+2026-10-29,Instagram,Sara,Return/Refund,8,6.8,5,True
+2026-10-29,Email,Yousef,Wrong item,35,8.3,3,True
+2026-10-29,X,Sara,App issue,32,7.9,4,True
+2026-10-30,X,Yousef,Payment,11,5.2,3,True
+2026-10-30,X,Ali,Delivery,30,11.2,4,True
+2026-10-30,Email,Ali,Payment,11,9.3,4,True
+2026-10-30,Email,Yousef,Return/Refund,46,4.8,4,True
+2026-10-30,Instagram,Omar,Payment,38,11.2,4,True
+2026-10-30,TikTok,Omar,Payment,42,8.2,5,True
+2026-10-30,Email,Omar,Wrong item,36,8.9,3,True
+2026-10-30,Email,Sara,Return/Refund,45,10.3,2,True
+2026-10-30,Instagram,Noor,Delivery,32,3.7,4,True
+2026-10-30,X,Omar,Return/Refund,20,7.4,4,True
+2026-10-30,X,Ali,App issue,11,11.4,5,True
+2026-10-30,TikTok,Noor,Return/Refund,58,3.0,3,True
+2026-10-30,Email,Omar,Wrong item,33,6.7,4,True
+2026-10-30,Email,Lina,Delivery,55,7.4,4,True
+2026-10-30,TikTok,Omar,Wrong item,37,7.7,4,True
+2026-10-30,Email,Omar,Delivery,66,7.6,3,False
+2026-10-30,TikTok,Noor,Payment,60,6.2,4,False
+2026-10-30,TikTok,Lina,Return/Refund,31,5.1,4,True
+2026-10-30,Email,Noor,Return/Refund,52,10.5,4,True
+2026-10-30,Instagram,Omar,App issue,18,2.2,4,True
+2026-10-30,Instagram,Lina,Delivery,26,5.7,5,True
+2026-10-30,Instagram,Yousef,App issue,29,9.7,3,True
+2026-10-30,Instagram,Omar,Return/Refund,14,11.1,5,True
+2026-10-30,Instagram,Lina,Wrong item,11,8.9,4,True
+2026-10-30,Instagram,Ali,Delivery,6,5.3,5,True
+2026-10-30,Email,Omar,App issue,30,11.2,5,True
+2026-10-30,Instagram,Noor,App issue,41,7.1,4,True
+2026-10-30,TikTok,Omar,Delivery,71,11.0,3,False
+2026-10-30,TikTok,Omar,Delivery,40,11.8,4,True
+2026-10-30,Email,Ali,Delivery,20,9.3,4,True
+2026-10-30,Instagram,Lina,Wrong item,25,4.8,5,True
+2026-10-30,Instagram,Omar,Delivery,35,10.1,4,True
+2026-10-30,TikTok,Omar,Return/Refund,62,10.8,4,False
+2026-10-30,Instagram,Omar,Return/Refund,61,4.3,3,False
+2026-10-30,Instagram,Yousef,Delivery,33,9.2,4,True
+2026-10-30,Instagram,Omar,Payment,28,8.5,5,True
+2026-10-30,Instagram,Ali,Return/Refund,21,9.0,5,True
+2026-10-30,Instagram,Sara,App issue,48,6.9,4,True
+2026-10-30,X,Lina,Delivery,9,7.4,3,True
+2026-10-30,X,Sara,Delivery,38,9.6,4,True
+2026-10-30,Instagram,Lina,Return/Refund,21,8.0,5,True
+2026-10-30,X,Omar,Delivery,24,4.7,4,True
+2026-10-30,Instagram,Noor,Delivery,35,9.8,3,True
+2026-10-30,Instagram,Sara,Delivery,13,7.1,5,True
+2026-10-30,Instagram,Yousef,Delivery,22,6.9,4,True
+2026-10-30,X,Lina,Return/Refund,34,11.0,3,True
+2026-10-30,TikTok,Ali,Wrong item,37,5.4,3,True
+2026-10-30,Email,Lina,Return/Refund,44,4.6,3,True
+2026-10-30,Email,Lina,Delivery,20,9.1,4,True
+2026-10-30,Instagram,Lina,Wrong item,25,5.6,5,True
+2026-10-30,Instagram,Sara,Payment,2,5.0,5,True
+2026-10-31,TikTok,Sara,Delivery,38,9.3,5,True
+2026-10-31,Instagram,Yousef,Delivery,2,11.2,5,True
+2026-10-31,Instagram,Noor,Return/Refund,28,3.2,3,True
+2026-10-31,Instagram,Yousef,App issue,6,8.4,5,True
+2026-10-31,TikTok,Noor,Wrong item,72,14.9,4,False
+2026-10-31,Instagram,Omar,Return/Refund,2,7.9,4,True
+2026-10-31,X,Noor,Payment,44,7.3,3,True
+2026-10-31,X,Ali,Delivery,22,6.3,3,True
+2026-10-31,TikTok,Yousef,Delivery,42,5.5,4,True
+2026-10-31,X,Sara,Delivery,9,8.3,4,True
+2026-10-31,X,Noor,Wrong item,17,9.0,4,True
+2026-10-31,Email,Lina,Wrong item,45,3.2,4,True
+2026-10-31,Instagram,Ali,Payment,35,8.6,4,True
+2026-10-31,Email,Noor,Return/Refund,41,9.2,5,True
+2026-10-31,X,Yousef,Delivery,28,4.7,3,True
+2026-10-31,Instagram,Lina,Delivery,2,7.6,5,True
+2026-10-31,Email,Omar,Delivery,30,9.6,4,True
+2026-10-31,Instagram,Noor,Delivery,26,6.3,4,True
+2026-10-31,Email,Omar,Delivery,22,8.6,5,True
+2026-10-31,Instagram,Sara,App issue,13,11.9,5,True
+2026-10-31,Instagram,Lina,Return/Refund,17,6.2,4,True
+2026-10-31,Instagram,Sara,Return/Refund,37,11.4,4,True
+2026-10-31,TikTok,Ali,Return/Refund,64,5.5,5,False
+2026-10-31,X,Noor,Payment,20,8.8,5,True
+2026-10-31,X,Noor,Delivery,10,10.1,4,True
+2026-10-31,X,Omar,Delivery,16,6.3,5,True
+2026-10-31,Email,Omar,Payment,32,5.3,4,True
+2026-10-31,TikTok,Ali,Delivery,69,9.8,5,False
+2026-10-31,Instagram,Lina,Delivery,42,11.5,4,True
+2026-10-31,X,Ali,Delivery,8,8.5,5,True
+2026-10-31,Email,Omar,Wrong item,59,11.7,3,True
+2026-11-01,Instagram,Omar,Delivery,4,8.4,5,True
+2026-11-01,Instagram,Ali,Wrong item,36,5.9,4,True
+2026-11-01,Email,Sara,Return/Refund,59,9.5,4,True
+2026-11-01,X,Lina,Return/Refund,17,7.1,4,True
+2026-11-01,Instagram,Yousef,Return/Refund,27,14.2,3,True
+2026-11-01,X,Noor,Delivery,48,12.5,4,True
+2026-11-01,TikTok,Lina,App issue,43,5.5,5,True
+2026-11-01,X,Yousef,Return/Refund,35,8.9,3,True
+2026-11-01,X,Sara,Return/Refund,2,5.0,5,True
+2026-11-01,Email,Sara,Payment,26,6.4,4,True
+2026-11-01,TikTok,Ali,Payment,47,13.1,4,True
+2026-11-01,TikTok,Ali,Return/Refund,40,9.3,5,True
+2026-11-01,Instagram,Ali,Return/Refund,8,8.2,5,True
+2026-11-01,Instagram,Omar,Return/Refund,23,9.4,4,True
+2026-11-01,Instagram,Ali,Payment,45,12.3,3,True
+2026-11-01,Instagram,Sara,Wrong item,36,9.5,4,True
+2026-11-01,Email,Noor,Delivery,37,4.2,4,True
+2026-11-01,Instagram,Ali,Payment,33,7.8,3,True
+2026-11-01,X,Sara,Return/Refund,2,8.9,5,True
+2026-11-01,X,Yousef,Wrong item,6,6.3,5,True
+2026-11-01,TikTok,Ali,Payment,28,6.0,3,True
+2026-11-01,Instagram,Omar,Wrong item,31,7.9,3,True
+2026-11-01,Instagram,Lina,Payment,12,6.8,5,True
+2026-11-01,Instagram,Omar,Delivery,5,5.2,4,True
+2026-11-01,Instagram,Yousef,Delivery,32,5.3,5,True
+2026-11-01,X,Yousef,Wrong item,27,7.0,5,True
+2026-11-01,TikTok,Noor,Delivery,64,10.9,3,False
+2026-11-01,Email,Lina,Payment,29,11.3,4,True
+2026-11-01,Email,Yousef,Delivery,65,10.1,5,False
+2026-11-01,Instagram,Yousef,Delivery,20,5.7,5,True
+2026-11-01,Instagram,Ali,Delivery,41,10.1,4,True
+2026-11-01,X,Sara,Wrong item,21,6.1,5,True
+2026-11-01,TikTok,Noor,Return/Refund,55,8.5,5,True
+2026-11-01,Email,Yousef,Wrong item,44,8.9,3,True
+2026-11-01,Email,Noor,Wrong item,39,6.0,3,True
+2026-11-01,Instagram,Lina,Wrong item,45,8.9,2,True
+2026-11-01,X,Omar,Payment,46,3.4,4,True
+2026-11-01,Email,Lina,Payment,71,5.6,4,False
+2026-11-01,X,Yousef,Return/Refund,40,11.7,4,True
+2026-11-01,TikTok,Omar,Delivery,45,11.3,2,True
+2026-11-01,Instagram,Yousef,Payment,2,8.9,5,True
+2026-11-01,Instagram,Omar,Return/Refund,34,13.7,3,True
+2026-11-01,Email,Ali,App issue,38,11.5,5,True
+2026-11-01,TikTok,Lina,Return/Refund,50,6.2,3,True
+2026-11-01,TikTok,Lina,Delivery,25,7.4,4,True
+2026-11-01,Instagram,Omar,Return/Refund,19,7.4,5,True
+2026-11-01,Email,Omar,Delivery,38,7.0,4,True
+2026-11-02,TikTok,Omar,Payment,51,8.5,4,True
+2026-11-02,Instagram,Sara,Wrong item,43,11.3,4,True
+2026-11-02,TikTok,Ali,Delivery,53,7.3,3,True
+2026-11-02,Instagram,Lina,Return/Refund,26,10.1,4,True
+2026-11-02,Instagram,Sara,App issue,58,14.9,3,True
+2026-11-02,Instagram,Lina,Return/Refund,6,6.1,5,True
+2026-11-02,Instagram,Sara,Delivery,25,12.1,4,True
+2026-11-02,TikTok,Sara,Return/Refund,54,10.3,4,True
+2026-11-02,X,Sara,Payment,33,11.8,4,True
+2026-11-02,X,Lina,Return/Refund,2,8.3,5,True
+2026-11-02,TikTok,Noor,App issue,68,10.1,1,False
+2026-11-02,Instagram,Noor,App issue,38,10.9,4,True
+2026-11-02,TikTok,Noor,Payment,59,8.8,5,True
+2026-11-02,Instagram,Yousef,App issue,26,9.3,5,True
+2026-11-02,X,Omar,Delivery,8,7.4,5,True
+2026-11-02,Instagram,Lina,App issue,44,11.3,3,True
+2026-11-02,X,Omar,Payment,3,6.7,4,True
+2026-11-02,Email,Omar,Payment,5,8.2,4,True
+2026-11-02,Email,Noor,App issue,32,8.8,4,True
+2026-11-02,TikTok,Lina,App issue,60,8.3,3,False
+2026-11-02,Instagram,Omar,Delivery,44,12.2,3,True
+2026-11-02,X,Lina,Wrong item,28,9.4,4,True
+2026-11-02,TikTok,Omar,Wrong item,50,7.4,2,True
+2026-11-02,Instagram,Yousef,App issue,13,15.3,4,True
+2026-11-02,Instagram,Sara,Return/Refund,26,10.4,4,True
+2026-11-02,Instagram,Sara,Delivery,29,10.0,4,True
+2026-11-02,Instagram,Noor,Payment,10,6.5,4,True
+2026-11-02,X,Ali,Wrong item,12,5.4,5,True
+2026-11-02,Email,Noor,Return/Refund,23,9.4,5,True
+2026-11-02,Instagram,Yousef,Return/Refund,17,8.0,4,True
+2026-11-02,Instagram,Yousef,Delivery,29,8.6,4,True
+2026-11-02,Email,Yousef,Delivery,44,7.1,4,True
+2026-11-02,TikTok,Omar,Return/Refund,48,10.3,4,True
+2026-11-02,Email,Sara,Delivery,30,2.0,3,True
+2026-11-02,X,Omar,App issue,34,7.9,4,True
+2026-11-02,Instagram,Yousef,Delivery,18,5.6,5,True
+2026-11-02,Email,Ali,Payment,38,7.9,5,True
+2026-11-02,Email,Sara,Payment,34,9.3,3,True
+2026-11-02,X,Omar,Return/Refund,19,4.7,5,True
+2026-11-03,TikTok,Sara,Delivery,59,6.5,2,True
+2026-11-03,Instagram,Yousef,Payment,20,13.0,4,True
+2026-11-03,Email,Noor,Delivery,70,5.5,3,False
+2026-11-03,Instagram,Omar,Delivery,76,8.5,3,False
+2026-11-03,TikTok,Yousef,Wrong item,52,8.9,3,True
+2026-11-03,Instagram,Noor,Delivery,37,9.6,3,True
+2026-11-03,X,Omar,Wrong item,10,6.8,5,True
+2026-11-03,Instagram,Omar,Wrong item,35,6.2,3,True
+2026-11-03,Email,Omar,App issue,2,8.7,4,True
+2026-11-03,X,Yousef,Delivery,23,11.8,4,True
+2026-11-03,Instagram,Omar,App issue,13,6.4,4,True
+2026-11-03,Instagram,Sara,Delivery,19,9.3,5,True
+2026-11-03,Instagram,Noor,App issue,20,8.1,5,True
+2026-11-03,Email,Lina,Delivery,26,4.9,5,True
+2026-11-03,TikTok,Omar,Payment,35,11.6,4,True
+2026-11-03,Email,Ali,Payment,52,11.6,4,True
+2026-11-03,X,Omar,Return/Refund,51,7.2,4,True
+2026-11-03,TikTok,Ali,Delivery,71,13.3,3,False
+2026-11-03,Instagram,Yousef,Return/Refund,18,10.3,4,True
+2026-11-03,Email,Omar,Payment,35,11.3,3,True
+2026-11-03,Instagram,Lina,Delivery,40,9.3,5,True
+2026-11-03,Instagram,Yousef,Payment,27,11.1,5,True
+2026-11-03,Email,Omar,Delivery,44,11.5,2,True
+2026-11-03,TikTok,Omar,Delivery,60,9.9,4,True
+2026-11-03,Instagram,Yousef,Wrong item,43,6.6,4,True
+2026-11-03,X,Sara,App issue,9,8.2,5,True
+2026-11-03,TikTok,Yousef,Payment,53,8.5,3,True
+2026-11-03,Email,Noor,Return/Refund,38,4.9,4,True
+2026-11-03,Instagram,Yousef,Delivery,34,3.0,2,True
+2026-11-03,X,Yousef,App issue,35,8.7,4,True
+2026-11-03,X,Sara,Delivery,37,7.4,3,True
+2026-11-03,TikTok,Omar,Payment,60,6.9,3,False
+2026-11-03,Email,Yousef,Delivery,29,9.5,4,True
+2026-11-03,Email,Yousef,Payment,34,5.6,3,True
+2026-11-03,Email,Omar,Delivery,43,7.9,4,True
+2026-11-03,X,Sara,Wrong item,26,6.6,3,True
+2026-11-03,TikTok,Noor,Return/Refund,42,6.3,3,True
+2026-11-03,X,Ali,Wrong item,16,8.4,3,True
+2026-11-03,Instagram,Lina,Delivery,28,7.9,3,True
+2026-11-03,Email,Ali,Delivery,40,4.9,3,True
+2026-11-04,Email,Noor,Delivery,29,10.3,4,True
+2026-11-04,Email,Ali,Delivery,43,11.2,3,True
+2026-11-04,TikTok,Noor,Wrong item,83,9.8,3,False
+2026-11-04,Instagram,Ali,Delivery,25,5.4,3,True
+2026-11-04,X,Omar,Return/Refund,30,6.7,3,True
+2026-11-04,Email,Sara,Wrong item,57,9.9,2,True
+2026-11-04,TikTok,Noor,Wrong item,48,6.9,3,True
+2026-11-04,Email,Omar,Payment,39,8.0,4,True
+2026-11-04,Email,Noor,Delivery,45,11.5,4,True
+2026-11-04,Email,Lina,Return/Refund,48,6.3,5,True
+2026-11-04,Instagram,Lina,Wrong item,2,9.0,4,True
+2026-11-04,Email,Omar,Delivery,38,4.8,4,True
+2026-11-04,Email,Sara,Delivery,43,10.7,4,True
+2026-11-04,Email,Ali,Payment,38,10.5,4,True
+2026-11-04,TikTok,Sara,Delivery,58,9.3,4,True
+2026-11-04,X,Yousef,Delivery,44,5.5,4,True
+2026-11-04,Email,Lina,Return/Refund,37,7.3,3,True
+2026-11-04,X,Noor,Delivery,17,7.3,4,True
+2026-11-04,Instagram,Yousef,Wrong item,19,8.1,4,True
+2026-11-04,X,Yousef,Payment,13,5.1,5,True
+2026-11-04,TikTok,Lina,Payment,69,9.8,4,False
+2026-11-04,Email,Lina,Payment,65,7.8,2,False
+2026-11-04,X,Sara,Delivery,12,7.9,5,True
+2026-11-04,Email,Omar,Wrong item,32,10.4,4,True
+2026-11-04,X,Lina,Return/Refund,29,9.8,4,True
+2026-11-04,TikTok,Lina,Delivery,64,10.7,3,False
+2026-11-04,TikTok,Lina,Payment,54,7.1,3,True
+2026-11-04,X,Yousef,Wrong item,7,6.7,5,True
+2026-11-04,Email,Lina,Wrong item,26,7.8,4,True
+2026-11-04,Email,Lina,Return/Refund,17,9.0,4,True
+2026-11-04,Email,Ali,Return/Refund,52,10.2,3,True
+2026-11-04,X,Omar,Delivery,12,8.3,4,True
+2026-11-04,Email,Omar,Return/Refund,66,7.7,4,False
+2026-11-04,TikTok,Omar,Delivery,47,9.0,4,True
+2026-11-04,Email,Ali,App issue,28,13.0,5,True
+2026-11-04,Instagram,Noor,Payment,15,7.7,5,True
+2026-11-04,Email,Yousef,Delivery,45,7.1,5,True
+2026-11-04,TikTok,Omar,Delivery,64,8.8,3,False
+2026-11-04,Email,Lina,Return/Refund,38,7.2,3,True
+2026-11-04,Instagram,Sara,App issue,46,8.8,4,True
+2026-11-04,X,Omar,Delivery,39,7.5,4,True
+2026-11-04,Instagram,Omar,Delivery,27,8.5,4,True
+2026-11-05,Instagram,Sara,Delivery,41,7.4,4,True
+2026-11-05,X,Lina,Payment,24,13.2,4,True
+2026-11-05,TikTok,Sara,App issue,37,10.2,3,True
+2026-11-05,TikTok,Yousef,Delivery,50,6.8,5,True
+2026-11-05,X,Omar,Delivery,14,10.6,5,True
+2026-11-05,Email,Sara,Delivery,17,7.2,4,True
+2026-11-05,Instagram,Lina,Delivery,38,11.0,3,True
+2026-11-05,Instagram,Ali,Delivery,17,11.0,4,True
+2026-11-05,Instagram,Yousef,Delivery,29,4.1,5,True
+2026-11-05,Email,Noor,Payment,55,6.9,5,True
+2026-11-05,TikTok,Lina,Delivery,76,9.7,2,False
+2026-11-05,Email,Lina,Delivery,55,13.0,3,True
+2026-11-05,TikTok,Omar,App issue,54,2.0,4,True
+2026-11-05,Instagram,Noor,Delivery,19,11.2,5,True
+2026-11-05,Instagram,Omar,App issue,43,10.4,3,True
+2026-11-05,X,Omar,Delivery,35,5.4,4,True
+2026-11-05,X,Ali,Delivery,13,7.4,5,True
+2026-11-05,TikTok,Omar,App issue,57,6.8,5,True
+2026-11-05,X,Lina,Delivery,70,9.0,2,False
+2026-11-05,Email,Lina,Payment,58,12.8,3,True
+2026-11-05,Email,Ali,Payment,64,8.4,3,False
+2026-11-05,Email,Ali,Delivery,60,13.1,4,True
+2026-11-05,X,Omar,Delivery,30,4.4,4,True
+2026-11-05,X,Lina,Return/Refund,26,8.4,4,True
+2026-11-05,Instagram,Omar,Wrong item,22,11.4,4,True
+2026-11-05,TikTok,Sara,Wrong item,75,6.7,4,False
+2026-11-05,Instagram,Lina,Delivery,30,13.1,3,True
+2026-11-05,Instagram,Noor,Return/Refund,2,5.4,4,True
+2026-11-05,X,Sara,Return/Refund,16,9.0,5,True
+2026-11-05,X,Ali,Return/Refund,23,8.0,3,True
+2026-11-05,X,Omar,App issue,13,10.7,5,True
+2026-11-05,Email,Omar,App issue,21,4.5,4,True
+2026-11-05,Instagram,Ali,Return/Refund,25,12.3,5,True
+2026-11-05,X,Ali,Payment,25,3.2,5,True
+2026-11-05,Email,Omar,Payment,59,2.5,5,True
+2026-11-05,Email,Lina,Wrong item,60,4.8,3,False
+2026-11-05,Email,Yousef,App issue,38,12.3,4,True
+2026-11-05,TikTok,Omar,Payment,60,2.3,3,False
+2026-11-05,TikTok,Noor,Delivery,46,3.5,4,True
+2026-11-05,Email,Lina,Wrong item,41,7.8,5,True
+2026-11-05,TikTok,Ali,Return/Refund,75,8.6,3,False
+2026-11-05,X,Ali,Wrong item,15,5.7,5,True
+2026-11-05,X,Noor,Wrong item,28,9.7,4,True
+2026-11-05,TikTok,Omar,Payment,63,5.9,4,False
+2026-11-05,Email,Noor,Delivery,49,10.4,2,True
+2026-11-05,TikTok,Lina,Delivery,61,10.6,3,False
+2026-11-05,Instagram,Lina,Delivery,38,7.4,3,True
+2026-11-05,Instagram,Ali,App issue,24,8.2,5,True
+2026-11-05,TikTok,Ali,Return/Refund,46,7.3,3,True
+2026-11-05,TikTok,Lina,Delivery,35,9.5,5,True
+2026-11-05,Email,Yousef,Return/Refund,72,8.0,3,False
+2026-11-05,TikTok,Yousef,Delivery,59,8.5,4,True
+2026-11-05,Email,Sara,Delivery,21,4.9,5,True
+2026-11-05,X,Omar,Payment,15,4.7,4,True
+2026-11-05,Instagram,Noor,App issue,14,7.3,4,True
+2026-11-05,Email,Omar,Return/Refund,54,7.6,4,True
+2026-11-05,Email,Ali,Return/Refund,18,14.0,5,True
+2026-11-05,Email,Noor,Return/Refund,24,14.8,5,True
+2026-11-05,X,Omar,Delivery,9,12.4,4,True
+2026-11-05,Instagram,Omar,Delivery,2,7.2,5,True
+2026-11-05,TikTok,Ali,App issue,78,4.6,4,False
+2026-11-05,TikTok,Omar,Delivery,64,10.5,2,False
+2026-11-05,Instagram,Ali,Return/Refund,34,4.2,2,True
+2026-11-05,Instagram,Yousef,Delivery,5,11.8,4,True
+2026-11-05,TikTok,Lina,Payment,60,7.9,3,False
+2026-11-06,Instagram,Ali,Delivery,29,8.6,4,True
+2026-11-06,X,Omar,App issue,48,10.3,3,True
+2026-11-06,X,Lina,App issue,12,5.8,4,True
+2026-11-06,TikTok,Sara,Return/Refund,59,8.7,4,True
+2026-11-06,X,Sara,App issue,38,9.6,3,True
+2026-11-06,Email,Ali,Payment,39,7.4,3,True
+2026-11-06,X,Noor,Delivery,26,5.5,5,True
+2026-11-06,TikTok,Omar,Delivery,60,4.4,2,True
+2026-11-06,TikTok,Lina,Delivery,41,4.6,4,True
+2026-11-06,TikTok,Yousef,Delivery,51,8.5,4,True
+2026-11-06,Email,Yousef,Delivery,27,9.1,3,True
+2026-11-06,Instagram,Ali,App issue,5,6.5,4,True
+2026-11-06,X,Lina,Delivery,9,7.2,5,True
+2026-11-06,X,Yousef,Wrong item,17,6.5,5,True
+2026-11-06,Instagram,Sara,Delivery,28,6.5,4,True
+2026-11-06,Instagram,Omar,Payment,25,9.1,4,True
+2026-11-06,Email,Omar,Delivery,41,9.6,4,True
+2026-11-06,TikTok,Yousef,Payment,60,3.1,5,False
+2026-11-06,Email,Lina,App issue,62,4.9,2,False
+2026-11-06,TikTok,Ali,Delivery,66,10.4,3,False
+2026-11-06,Instagram,Omar,Delivery,14,5.8,3,True
+2026-11-06,Instagram,Ali,Return/Refund,13,9.2,4,True
+2026-11-06,Instagram,Sara,Return/Refund,8,8.6,5,True
+2026-11-06,Instagram,Omar,App issue,12,6.3,5,True
+2026-11-06,X,Yousef,Wrong item,27,12.5,3,True
+2026-11-06,X,Ali,Delivery,28,11.0,3,True
+2026-11-06,Instagram,Sara,App issue,35,7.8,3,True
+2026-11-06,Instagram,Ali,Return/Refund,13,6.1,5,True
+2026-11-06,Instagram,Yousef,Payment,9,11.1,4,True
+2026-11-06,Email,Sara,App issue,23,6.6,3,True
+2026-11-06,Email,Yousef,Return/Refund,29,4.9,3,True
+2026-11-06,X,Sara,Return/Refund,51,11.2,4,True
+2026-11-06,Instagram,Lina,App issue,19,5.9,4,True
+2026-11-06,Email,Yousef,App issue,34,7.5,4,True
+2026-11-06,Instagram,Sara,Payment,21,10.6,4,True
+2026-11-06,Instagram,Sara,App issue,22,7.8,4,True
+2026-11-06,TikTok,Sara,Return/Refund,48,6.3,3,True
+2026-11-06,Email,Noor,Delivery,36,2.9,5,True
+2026-11-06,X,Ali,Return/Refund,9,13.5,5,True
+2026-11-06,Instagram,Ali,App issue,8,10.7,4,True
+2026-11-06,X,Yousef,Return/Refund,10,9.8,5,True
+2026-11-06,Email,Sara,Delivery,45,8.3,4,True
+2026-11-06,Instagram,Ali,Wrong item,30,9.0,4,True
+2026-11-06,Instagram,Ali,App issue,37,5.0,4,True
+2026-11-06,Instagram,Sara,Return/Refund,23,7.9,5,True
+2026-11-06,Instagram,Lina,Delivery,12,13.7,5,True
+2026-11-07,X,Noor,Wrong item,33,10.9,4,True
+2026-11-07,Email,Ali,Return/Refund,46,4.1,3,True
+2026-11-07,TikTok,Omar,App issue,75,5.1,3,False
+2026-11-07,X,Omar,Wrong item,51,7.0,4,True
+2026-11-07,Instagram,Lina,App issue,12,8.2,5,True
+2026-11-07,Email,Omar,Payment,43,8.0,5,True
+2026-11-07,X,Lina,Delivery,42,6.4,4,True
+2026-11-07,Instagram,Sara,Return/Refund,4,5.2,4,True
+2026-11-07,Email,Sara,Wrong item,16,7.7,4,True
+2026-11-07,X,Sara,Return/Refund,21,8.4,5,True
+2026-11-07,Instagram,Yousef,Wrong item,32,11.5,5,True
+2026-11-07,Instagram,Lina,Return/Refund,30,8.4,3,True
+2026-11-07,Instagram,Omar,Payment,13,7.6,4,True
+2026-11-07,Email,Lina,Delivery,69,14.7,3,False
+2026-11-07,X,Lina,App issue,27,11.6,3,True
+2026-11-07,X,Sara,Return/Refund,40,2.0,5,True
+2026-11-07,Email,Noor,Delivery,31,7.9,3,True
+2026-11-07,Instagram,Sara,App issue,5,7.9,4,True
+2026-11-07,X,Sara,Delivery,2,9.6,5,True
+2026-11-07,TikTok,Omar,Wrong item,53,6.6,4,True
+2026-11-07,X,Ali,App issue,28,9.1,4,True
+2026-11-07,TikTok,Lina,Delivery,45,6.6,4,True
+2026-11-07,Email,Ali,Delivery,42,6.9,4,True
+2026-11-07,Instagram,Ali,Delivery,42,9.8,4,True
+2026-11-07,X,Ali,Delivery,12,7.4,5,True
+2026-11-07,Instagram,Noor,Delivery,8,6.4,5,True
+2026-11-07,TikTok,Noor,Delivery,45,6.7,5,True
+2026-11-07,Email,Ali,Wrong item,49,7.5,3,True
+2026-11-07,Instagram,Ali,Return/Refund,22,4.6,4,True
+2026-11-07,TikTok,Noor,Return/Refund,58,8.1,4,True
+2026-11-07,Instagram,Ali,Wrong item,10,6.9,4,True
+2026-11-07,X,Ali,Payment,2,9.1,4,True
+2026-11-07,Instagram,Yousef,Delivery,17,8.8,3,True
+2026-11-07,Instagram,Sara,Payment,19,4.3,5,True
+2026-11-07,TikTok,Yousef,Delivery,72,7.7,3,False
+2026-11-07,Email,Lina,Return/Refund,36,6.8,3,True
+2026-11-08,TikTok,Lina,Delivery,58,10.5,3,True
+2026-11-08,TikTok,Sara,App issue,37,8.4,3,True
+2026-11-08,Instagram,Ali,Delivery,35,6.3,3,True
+2026-11-08,X,Ali,Delivery,27,7.2,4,True
+2026-11-08,Instagram,Sara,Payment,15,5.4,4,True
+2026-11-08,Email,Lina,App issue,39,13.7,4,True
+2026-11-08,Email,Yousef,Return/Refund,90,5.3,3,False
+2026-11-08,Instagram,Sara,Delivery,66,6.4,4,False
+2026-11-08,Instagram,Ali,Delivery,42,12.4,4,True
+2026-11-08,Email,Lina,Delivery,35,7.5,4,True
+2026-11-08,X,Lina,Return/Refund,20,10.6,5,True
+2026-11-08,Email,Noor,Return/Refund,54,5.8,5,True
+2026-11-08,Instagram,Yousef,Delivery,20,7.6,3,True
+2026-11-08,Email,Ali,Payment,14,8.1,4,True
+2026-11-08,TikTok,Sara,Delivery,42,11.5,3,True
+2026-11-08,Email,Lina,App issue,47,6.4,4,True
+2026-11-08,Email,Ali,Delivery,47,7.0,4,True
+2026-11-08,Instagram,Ali,Delivery,5,8.9,5,True
+2026-11-08,Instagram,Sara,Delivery,12,9.0,4,True
+2026-11-08,Instagram,Lina,Return/Refund,10,5.4,5,True
+2026-11-08,Instagram,Noor,Return/Refund,9,7.9,3,True
+2026-11-08,Instagram,Ali,Delivery,2,3.8,5,True
+2026-11-08,Instagram,Yousef,Delivery,34,2.7,2,True
+2026-11-08,Instagram,Lina,Return/Refund,2,2.3,3,True
+2026-11-08,Email,Sara,Wrong item,47,7.8,5,True
+2026-11-08,X,Yousef,Return/Refund,25,13.2,4,True
+2026-11-08,Instagram,Lina,Return/Refund,12,3.9,5,True
+2026-11-08,Email,Sara,Delivery,32,8.0,4,True
+2026-11-08,X,Sara,Return/Refund,49,10.6,4,True
+2026-11-08,Email,Omar,Return/Refund,45,8.7,2,True
+2026-11-08,Email,Sara,Delivery,35,8.9,5,True
+2026-11-08,Email,Lina,App issue,52,11.8,3,True
+2026-11-08,Instagram,Lina,Delivery,23,8.2,4,True
+2026-11-08,TikTok,Ali,Wrong item,62,6.3,4,False
+2026-11-08,Email,Noor,Wrong item,57,5.3,4,True
+2026-11-09,X,Yousef,Delivery,43,9.1,4,True
+2026-11-09,Instagram,Noor,App issue,14,7.8,5,True
+2026-11-09,Email,Ali,Delivery,27,12.0,5,True
+2026-11-09,Email,Yousef,Payment,49,6.4,2,True
+2026-11-09,Instagram,Yousef,Payment,31,10.1,3,True
+2026-11-09,X,Lina,Return/Refund,31,9.5,5,True
+2026-11-09,Email,Lina,App issue,37,7.0,5,True
+2026-11-09,X,Lina,Wrong item,12,11.1,5,True
+2026-11-09,X,Noor,Payment,48,6.5,3,True
+2026-11-09,TikTok,Ali,Return/Refund,54,7.0,4,True
+2026-11-09,X,Noor,Payment,54,4.8,4,True
+2026-11-09,Instagram,Omar,Delivery,10,11.1,4,True
+2026-11-09,Instagram,Sara,Wrong item,9,4.7,4,True
+2026-11-09,X,Ali,Delivery,17,3.0,4,True
+2026-11-09,Instagram,Omar,Wrong item,6,3.7,4,True
+2026-11-09,TikTok,Yousef,Wrong item,61,14.0,3,False
+2026-11-09,TikTok,Sara,Return/Refund,59,3.7,3,True
+2026-11-09,TikTok,Sara,App issue,54,5.4,4,True
+2026-11-09,Instagram,Yousef,Return/Refund,29,4.1,5,True
+2026-11-09,TikTok,Sara,Wrong item,34,9.9,5,True
+2026-11-09,Email,Omar,Delivery,47,5.8,5,True
+2026-11-09,Email,Lina,Payment,53,8.1,4,True
+2026-11-09,Instagram,Ali,Wrong item,35,9.0,3,True
+2026-11-09,X,Noor,Wrong item,25,9.3,4,True
+2026-11-09,Instagram,Lina,Wrong item,11,4.8,5,True
+2026-11-09,TikTok,Lina,Delivery,80,7.8,4,False
+2026-11-09,TikTok,Yousef,Wrong item,43,12.6,4,True
+2026-11-09,X,Ali,App issue,42,10.6,5,True
+2026-11-09,X,Noor,Payment,41,7.4,5,True
+2026-11-09,X,Noor,Return/Refund,35,7.0,2,True
+2026-11-09,X,Omar,Delivery,35,6.9,4,True
+2026-11-09,Instagram,Lina,Payment,43,10.5,4,True
+2026-11-09,X,Noor,Delivery,7,12.0,5,True
+2026-11-09,X,Ali,Wrong item,53,5.3,3,True
+2026-11-09,X,Noor,App issue,19,6.3,4,True
+2026-11-09,Email,Omar,Wrong item,32,7.3,5,True
+2026-11-09,X,Omar,App issue,20,6.9,4,True
+2026-11-10,Email,Omar,Wrong item,25,7.5,3,True
+2026-11-10,TikTok,Ali,Delivery,49,8.5,5,True
+2026-11-10,TikTok,Lina,Delivery,68,12.1,3,False
+2026-11-10,Email,Ali,Wrong item,45,10.1,4,True
+2026-11-10,X,Ali,Return/Refund,42,8.2,4,True
+2026-11-10,X,Noor,Payment,37,12.3,4,True
+2026-11-10,X,Omar,Wrong item,19,9.8,4,True
+2026-11-10,Instagram,Lina,Delivery,36,6.2,4,True
+2026-11-10,Instagram,Omar,App issue,14,11.2,4,True
+2026-11-10,X,Omar,Delivery,47,8.3,2,True
+2026-11-10,Instagram,Ali,Payment,18,10.7,5,True
+2026-11-10,X,Lina,Delivery,17,9.7,4,True
+2026-11-10,Instagram,Noor,Return/Refund,34,2.4,4,True
+2026-11-10,Instagram,Noor,Delivery,7,8.6,4,True
+2026-11-10,Email,Yousef,Delivery,27,6.2,5,True
+2026-11-10,Email,Lina,Delivery,58,8.3,2,True
+2026-11-10,Instagram,Omar,Payment,43,4.9,4,True
+2026-11-10,Email,Noor,App issue,34,7.9,4,True
+2026-11-10,Instagram,Ali,App issue,27,6.4,5,True
+2026-11-10,TikTok,Omar,Return/Refund,39,15.1,4,True
+2026-11-10,Instagram,Ali,App issue,5,9.7,5,True
+2026-11-10,Instagram,Yousef,Delivery,32,2.0,4,True
+2026-11-10,Email,Yousef,App issue,40,11.8,3,True
+2026-11-10,TikTok,Omar,App issue,76,9.6,2,False
+2026-11-10,Instagram,Sara,Delivery,27,9.4,5,True
+2026-11-10,Email,Omar,Return/Refund,35,4.8,5,True
+2026-11-10,Email,Sara,App issue,32,6.8,3,True
+2026-11-10,X,Omar,Delivery,28,8.1,4,True
+2026-11-10,Instagram,Omar,Return/Refund,47,12.2,4,True
+2026-11-10,X,Sara,Delivery,22,5.7,3,True
+2026-11-10,Email,Noor,Delivery,46,9.2,4,True
+2026-11-10,Email,Lina,Payment,49,7.6,5,True
+2026-11-10,Instagram,Lina,App issue,27,10.8,3,True
+2026-11-10,Instagram,Sara,Return/Refund,42,8.6,4,True
+2026-11-10,TikTok,Yousef,Delivery,62,7.1,3,False
+2026-11-11,Email,Lina,Return/Refund,29,9.8,5,True
+2026-11-11,Instagram,Lina,Delivery,22,8.7,4,True
+2026-11-11,Instagram,Yousef,App issue,18,9.6,5,True
+2026-11-11,Instagram,Yousef,Return/Refund,20,3.3,5,True
+2026-11-11,X,Sara,Payment,23,13.1,3,True
+2026-11-11,Email,Lina,Wrong item,44,8.3,5,True
+2026-11-11,Email,Lina,Delivery,39,13.6,4,True
+2026-11-11,X,Yousef,Delivery,31,5.4,4,True
+2026-11-11,X,Sara,Delivery,24,6.8,3,True
+2026-11-11,X,Omar,Delivery,10,10.2,4,True
+2026-11-11,TikTok,Noor,Delivery,58,9.3,4,True
+2026-11-11,Email,Noor,Payment,44,13.5,4,True
+2026-11-11,TikTok,Sara,Return/Refund,53,4.1,3,True
+2026-11-11,Instagram,Ali,Delivery,5,14.4,5,True
+2026-11-11,X,Yousef,Delivery,21,7.9,5,True
+2026-11-11,X,Sara,Return/Refund,8,6.2,4,True
+2026-11-11,Email,Sara,Delivery,15,9.7,5,True
+2026-11-11,TikTok,Noor,App issue,51,2.5,3,True
+2026-11-11,X,Lina,Delivery,37,9.2,4,True
+2026-11-11,Instagram,Lina,Delivery,25,9.9,4,True
+2026-11-11,TikTok,Yousef,Return/Refund,60,8.4,4,False
+2026-11-11,Email,Noor,Return/Refund,7,5.3,4,True
+2026-11-11,TikTok,Omar,App issue,68,6.5,3,False
+2026-11-11,Email,Lina,Wrong item,37,6.1,4,True
+2026-11-11,Email,Lina,Delivery,39,4.5,4,True
+2026-11-11,Instagram,Ali,Wrong item,22,5.6,4,True
+2026-11-11,TikTok,Sara,App issue,35,5.8,5,True
+2026-11-11,Instagram,Omar,Return/Refund,18,5.0,4,True
+2026-11-11,Instagram,Sara,Return/Refund,37,3.7,4,True
+2026-11-11,Email,Omar,Delivery,3,9.4,5,True
+2026-11-11,Instagram,Omar,Wrong item,45,10.8,4,True
+2026-11-11,Instagram,Ali,Delivery,2,9.2,4,True
+2026-11-11,Instagram,Sara,Return/Refund,37,9.0,2,True
+2026-11-11,Email,Ali,App issue,36,10.4,3,True
+2026-11-11,Instagram,Noor,Return/Refund,30,12.7,4,True
+2026-11-11,Instagram,Yousef,Return/Refund,13,10.9,5,True
+2026-11-11,Email,Omar,Payment,45,6.4,3,True
+2026-11-11,Instagram,Omar,Wrong item,16,5.5,3,True
+2026-11-11,Instagram,Omar,Return/Refund,25,8.8,4,True
+2026-11-11,Instagram,Sara,Payment,53,12.8,4,True
+2026-11-12,Instagram,Lina,Return/Refund,9,5.5,5,True
+2026-11-12,Instagram,Lina,Wrong item,29,7.8,5,True
+2026-11-12,Instagram,Sara,Delivery,27,4.7,3,True
+2026-11-12,X,Yousef,Wrong item,34,9.5,5,True
+2026-11-12,X,Yousef,App issue,33,10.7,3,True
+2026-11-12,Instagram,Lina,Return/Refund,4,6.5,5,True
+2026-11-12,X,Noor,Wrong item,22,3.7,4,True
+2026-11-12,Email,Omar,Wrong item,24,9.0,4,True
+2026-11-12,TikTok,Ali,Return/Refund,56,4.4,3,True
+2026-11-12,Email,Lina,Return/Refund,27,6.5,5,True
+2026-11-12,Instagram,Omar,Delivery,7,5.7,4,True
+2026-11-12,Email,Omar,Return/Refund,61,12.4,3,False
+2026-11-12,X,Sara,Return/Refund,14,10.5,5,True
+2026-11-12,Email,Sara,Delivery,39,4.6,4,True
+2026-11-12,Email,Noor,Wrong item,34,4.8,4,True
+2026-11-12,Instagram,Lina,Delivery,25,10.9,5,True
+2026-11-12,Instagram,Yousef,Return/Refund,17,8.7,5,True
+2026-11-12,Instagram,Yousef,Payment,28,7.7,5,True
+2026-11-12,Email,Yousef,Delivery,25,5.2,2,True
+2026-11-12,X,Yousef,App issue,25,11.2,4,True
+2026-11-12,TikTok,Sara,Wrong item,67,10.0,2,False
+2026-11-12,Instagram,Yousef,Wrong item,21,10.2,4,True
+2026-11-12,Instagram,Lina,Return/Refund,13,12.1,4,True
+2026-11-12,Instagram,Omar,App issue,20,7.5,5,True
+2026-11-12,Email,Yousef,App issue,54,11.3,5,True
+2026-11-12,Email,Noor,Delivery,17,9.2,4,True
+2026-11-12,TikTok,Noor,Return/Refund,75,10.2,2,False
+2026-11-12,TikTok,Omar,Return/Refund,37,10.4,3,True
+2026-11-12,Email,Sara,Payment,44,12.2,3,True
+2026-11-12,TikTok,Noor,Wrong item,48,13.9,4,True
+2026-11-12,Instagram,Sara,Wrong item,50,5.3,4,True
+2026-11-12,Instagram,Omar,Payment,19,10.0,4,True
+2026-11-12,Instagram,Omar,Wrong item,3,7.8,5,True
+2026-11-13,X,Yousef,Delivery,16,9.1,4,True
+2026-11-13,Instagram,Sara,Delivery,2,9.8,5,True
+2026-11-13,Instagram,Sara,Delivery,40,10.9,2,True
+2026-11-13,Email,Yousef,Return/Refund,25,6.5,3,True
+2026-11-13,Instagram,Omar,Return/Refund,38,5.5,5,True
+2026-11-13,TikTok,Ali,Delivery,51,10.4,4,True
+2026-11-13,TikTok,Lina,Return/Refund,48,7.5,4,True
+2026-11-13,Instagram,Noor,Delivery,25,7.0,4,True
+2026-11-13,Email,Omar,Delivery,47,10.9,4,True
+2026-11-13,Instagram,Sara,Return/Refund,33,7.6,3,True
+2026-11-13,Instagram,Yousef,Return/Refund,29,10.2,4,True
+2026-11-13,Instagram,Omar,Return/Refund,34,7.9,3,True
+2026-11-13,Instagram,Ali,Delivery,25,7.4,4,True
+2026-11-13,Email,Ali,Delivery,49,9.9,4,True
+2026-11-13,Instagram,Yousef,App issue,11,4.6,5,True
+2026-11-13,Instagram,Yousef,Delivery,35,6.0,2,True
+2026-11-13,TikTok,Ali,Delivery,56,5.6,5,True
+2026-11-13,Instagram,Yousef,Return/Refund,24,8.5,3,True
+2026-11-13,Email,Yousef,Return/Refund,23,9.1,3,True
+2026-11-13,Instagram,Sara,Delivery,48,5.7,3,True
+2026-11-13,Instagram,Noor,Delivery,9,7.4,3,True
+2026-11-13,TikTok,Omar,Delivery,49,9.1,3,True
+2026-11-13,Instagram,Noor,Return/Refund,7,2.7,5,True
+2026-11-13,X,Ali,Delivery,28,6.4,4,True
+2026-11-13,X,Omar,App issue,56,10.5,3,True
+2026-11-13,Instagram,Ali,Return/Refund,31,4.4,4,True
+2026-11-13,X,Omar,Return/Refund,26,4.9,5,True
+2026-11-13,Instagram,Yousef,Return/Refund,33,10.1,4,True
+2026-11-13,Email,Sara,Return/Refund,66,10.4,4,False
+2026-11-13,TikTok,Lina,Return/Refund,49,7.7,4,True
+2026-11-13,Instagram,Omar,Delivery,24,10.2,5,True
+2026-11-13,Instagram,Omar,Delivery,2,8.8,5,True
+2026-11-13,Instagram,Noor,Delivery,2,7.7,3,True
+2026-11-13,X,Yousef,Delivery,20,12.4,5,True
+2026-11-13,Instagram,Sara,Delivery,42,4.4,3,True
+2026-11-13,Email,Sara,App issue,18,4.9,5,True
+2026-11-13,Instagram,Noor,Return/Refund,13,6.5,5,True
+2026-11-13,Email,Yousef,Delivery,61,10.5,4,False
+2026-11-13,X,Ali,Delivery,7,12.3,5,True
+2026-11-13,Email,Lina,Wrong item,48,7.2,3,True
+2026-11-13,TikTok,Ali,Return/Refund,60,11.2,3,True
+2026-11-13,Email,Noor,App issue,32,10.1,3,True
+2026-11-13,Instagram,Sara,Wrong item,13,9.5,5,True
+2026-11-13,Instagram,Lina,Delivery,2,6.2,5,True
+2026-11-13,X,Noor,Return/Refund,41,7.0,2,True
+2026-11-13,Instagram,Lina,Wrong item,29,10.3,4,True
+2026-11-13,Instagram,Omar,Payment,35,10.2,4,True
+2026-11-13,Instagram,Sara,Wrong item,34,7.2,3,True
+2026-11-13,Instagram,Yousef,Delivery,2,5.2,4,True
+2026-11-13,Email,Yousef,Delivery,39,7.6,4,True
+2026-11-13,Instagram,Yousef,Return/Refund,36,4.9,5,True
+2026-11-13,X,Noor,App issue,49,9.4,2,True
+2026-11-13,TikTok,Noor,Wrong item,67,4.6,3,False
+2026-11-13,TikTok,Lina,Delivery,36,6.9,5,True
+2026-11-13,Email,Ali,Return/Refund,53,5.3,4,True
+2026-11-13,TikTok,Ali,Delivery,45,8.7,4,True
+2026-11-13,Instagram,Noor,Delivery,43,8.6,3,True
+2026-11-13,X,Lina,Payment,23,5.8,4,True
+2026-11-13,Email,Yousef,App issue,45,6.1,4,True
+2026-11-13,Instagram,Lina,Return/Refund,34,10.1,5,True
+2026-11-14,Instagram,Ali,App issue,16,5.7,4,True
+2026-11-14,Email,Ali,App issue,62,6.9,4,False
+2026-11-14,Instagram,Ali,Payment,41,12.2,4,True
+2026-11-14,TikTok,Sara,Wrong item,20,6.8,5,True
+2026-11-14,X,Ali,App issue,45,10.3,4,True
+2026-11-14,X,Sara,Payment,32,5.3,3,True
+2026-11-14,Instagram,Sara,Payment,25,9.5,4,True
+2026-11-14,TikTok,Yousef,Delivery,58,8.5,3,True
+2026-11-14,Email,Ali,Return/Refund,37,7.7,4,True
+2026-11-14,TikTok,Yousef,Payment,35,8.1,3,True
+2026-11-14,Instagram,Yousef,Delivery,6,8.8,5,True
+2026-11-14,TikTok,Ali,Delivery,59,8.5,3,True
+2026-11-14,Email,Ali,Payment,33,11.8,5,True
+2026-11-14,TikTok,Lina,Delivery,54,10.7,3,True
+2026-11-14,Instagram,Yousef,Return/Refund,28,6.9,4,True
+2026-11-14,TikTok,Noor,Wrong item,51,7.1,4,True
+2026-11-14,TikTok,Lina,App issue,53,5.1,5,True
+2026-11-14,Email,Yousef,Payment,43,6.0,3,True
+2026-11-14,Email,Ali,App issue,22,11.5,5,True
+2026-11-14,TikTok,Ali,Payment,48,7.7,4,True
+2026-11-14,TikTok,Ali,Delivery,48,9.2,4,True
+2026-11-14,Email,Yousef,Delivery,34,2.5,4,True
+2026-11-14,Email,Lina,Delivery,55,3.4,4,True
+2026-11-14,Instagram,Sara,Delivery,6,7.9,5,True
+2026-11-14,Email,Lina,Return/Refund,42,10.4,3,True
+2026-11-14,Instagram,Ali,Return/Refund,16,9.3,4,True
+2026-11-14,Email,Ali,Delivery,32,12.0,5,True
+2026-11-14,Instagram,Yousef,Delivery,12,9.9,5,True
+2026-11-14,X,Sara,Payment,28,7.9,4,True
+2026-11-15,Email,Lina,Delivery,40,7.6,3,True
+2026-11-15,Instagram,Lina,Wrong item,13,6.6,3,True
+2026-11-15,Email,Omar,Wrong item,24,8.9,4,True
+2026-11-15,X,Noor,Return/Refund,21,10.0,4,True
+2026-11-15,X,Omar,Delivery,30,8.3,3,True
+2026-11-15,Email,Yousef,Wrong item,35,4.2,5,True
+2026-11-15,Instagram,Ali,Wrong item,32,6.0,5,True
+2026-11-15,Instagram,Ali,Wrong item,18,8.3,4,True
+2026-11-15,X,Lina,App issue,10,9.5,5,True
+2026-11-15,Instagram,Noor,Return/Refund,2,5.3,4,True
+2026-11-15,X,Lina,Return/Refund,6,12.5,4,True
+2026-11-15,X,Sara,Delivery,23,6.4,5,True
+2026-11-15,Instagram,Yousef,Delivery,20,9.8,3,True
+2026-11-15,Instagram,Lina,App issue,5,7.2,5,True
+2026-11-15,TikTok,Lina,Payment,45,8.9,3,True
+2026-11-15,TikTok,Ali,Return/Refund,55,4.7,3,True
+2026-11-15,TikTok,Ali,Delivery,50,8.6,3,True
+2026-11-15,X,Ali,Delivery,30,9.3,2,True
+2026-11-15,Instagram,Yousef,Delivery,24,10.1,5,True
+2026-11-15,X,Yousef,Wrong item,30,7.2,4,True
+2026-11-15,Instagram,Omar,Delivery,24,10.8,4,True
+2026-11-15,X,Omar,Return/Refund,12,6.4,4,True
+2026-11-15,Instagram,Yousef,App issue,23,11.0,5,True
+2026-11-15,Email,Ali,Wrong item,37,8.7,5,True
+2026-11-15,Instagram,Omar,Delivery,30,8.0,4,True
+2026-11-15,Email,Ali,Payment,46,10.3,4,True
+2026-11-15,X,Yousef,Delivery,23,7.1,5,True
+2026-11-15,Instagram,Ali,Delivery,40,7.7,4,True
+2026-11-15,Email,Lina,Payment,46,8.5,2,True
+2026-11-15,Instagram,Ali,Return/Refund,14,7.9,5,True
+2026-11-15,Instagram,Sara,Return/Refund,19,4.9,4,True
+2026-11-15,Instagram,Yousef,Return/Refund,11,6.9,4,True
+2026-11-15,Email,Lina,App issue,38,8.9,4,True
+2026-11-15,Email,Lina,App issue,24,7.7,5,True
+2026-11-16,Instagram,Sara,Delivery,22,9.6,5,True
+2026-11-16,X,Omar,App issue,41,7.2,3,True
+2026-11-16,Email,Yousef,Return/Refund,44,7.4,3,True
+2026-11-16,Email,Yousef,Delivery,37,12.1,3,True
+2026-11-16,X,Noor,App issue,15,4.7,5,True
+2026-11-16,Instagram,Noor,Delivery,18,5.4,4,True
+2026-11-16,Email,Sara,Wrong item,26,7.2,3,True
+2026-11-16,Instagram,Noor,App issue,29,11.6,3,True
+2026-11-16,Instagram,Ali,Return/Refund,45,12.4,3,True
+2026-11-16,Instagram,Sara,Delivery,25,9.1,4,True
+2026-11-16,TikTok,Noor,Delivery,61,11.5,3,False
+2026-11-16,Email,Yousef,App issue,47,7.7,4,True
+2026-11-16,Email,Ali,Wrong item,59,2.6,3,True
+2026-11-16,Email,Ali,Wrong item,53,9.5,4,True
+2026-11-16,Email,Omar,Delivery,36,8.7,4,True
+2026-11-16,TikTok,Omar,Delivery,97,9.6,3,False
+2026-11-16,Instagram,Noor,App issue,37,2.8,4,True
+2026-11-16,X,Ali,Delivery,13,3.3,2,True
+2026-11-16,TikTok,Sara,Wrong item,35,7.7,2,True
+2026-11-16,X,Sara,Return/Refund,22,2.0,5,True
+2026-11-16,Instagram,Omar,Return/Refund,43,7.2,3,True
+2026-11-16,Instagram,Lina,Return/Refund,36,5.4,4,True
+2026-11-16,X,Omar,Return/Refund,42,10.6,4,True
+2026-11-16,TikTok,Sara,Delivery,56,4.1,3,True
+2026-11-16,X,Sara,Return/Refund,47,8.2,3,True
+2026-11-16,Instagram,Yousef,App issue,41,7.9,4,True
+2026-11-16,Instagram,Omar,Delivery,39,7.6,4,True
+2026-11-16,X,Omar,Wrong item,47,10.0,5,True
+2026-11-16,Email,Omar,Delivery,41,7.9,3,True
+2026-11-16,X,Ali,Delivery,30,7.9,4,True
+2026-11-16,Email,Lina,Wrong item,37,10.8,3,True
+2026-11-16,Instagram,Noor,Delivery,17,11.8,4,True
+2026-11-16,X,Noor,Payment,25,6.3,5,True
+2026-11-16,X,Omar,App issue,50,8.8,5,True
+2026-11-16,Email,Noor,Payment,55,9.9,4,True
+2026-11-16,X,Sara,Wrong item,30,8.6,4,True
+2026-11-16,Instagram,Sara,App issue,18,7.6,4,True
+2026-11-16,Instagram,Yousef,Return/Refund,3,11.5,5,True
+2026-11-16,X,Ali,App issue,7,8.5,5,True
+2026-11-16,Instagram,Omar,Return/Refund,4,2.9,5,True
+2026-11-16,Instagram,Noor,Delivery,39,8.5,4,True
+2026-11-16,Email,Lina,Wrong item,32,3.9,4,True
+2026-11-16,Instagram,Noor,Delivery,20,5.1,3,True
+2026-11-17,X,Noor,Return/Refund,5,7.3,5,True
+2026-11-17,TikTok,Sara,Delivery,70,7.4,3,False
+2026-11-17,Instagram,Omar,Return/Refund,22,10.5,5,True
+2026-11-17,X,Ali,Return/Refund,35,11.3,5,True
+2026-11-17,Email,Ali,Payment,18,7.6,3,True
+2026-11-17,Instagram,Lina,Return/Refund,54,8.7,4,True
+2026-11-17,X,Noor,Return/Refund,24,7.9,5,True
+2026-11-17,X,Sara,Return/Refund,20,11.7,5,True
+2026-11-17,TikTok,Ali,Delivery,61,9.1,2,False
+2026-11-17,Email,Omar,Payment,28,5.9,4,True
+2026-11-17,Email,Sara,Delivery,40,5.9,4,True
+2026-11-17,Email,Ali,Delivery,34,6.8,5,True
+2026-11-17,X,Lina,Return/Refund,23,6.7,3,True
+2026-11-17,Instagram,Sara,Payment,41,9.6,4,True
+2026-11-17,TikTok,Sara,Return/Refund,52,9.3,4,True
+2026-11-17,TikTok,Sara,Delivery,36,7.0,4,True
+2026-11-17,TikTok,Noor,Return/Refund,43,10.3,3,True
+2026-11-17,Instagram,Omar,Payment,54,4.0,5,True
+2026-11-17,Instagram,Noor,Delivery,4,8.2,4,True
+2026-11-17,Instagram,Noor,Delivery,14,7.3,4,True
+2026-11-17,Instagram,Ali,Wrong item,22,7.4,5,True
+2026-11-17,Email,Noor,Payment,36,10.1,4,True
+2026-11-17,Email,Omar,Return/Refund,13,8.7,5,True
+2026-11-17,Email,Omar,App issue,41,4.4,3,True
+2026-11-17,TikTok,Lina,Payment,58,6.0,3,True
+2026-11-17,Email,Sara,Wrong item,31,6.5,4,True
+2026-11-17,Email,Sara,Delivery,36,9.6,5,True
+2026-11-17,X,Omar,App issue,16,8.7,3,True
+2026-11-17,Instagram,Sara,Wrong item,15,8.8,4,True
+2026-11-17,X,Omar,App issue,15,7.7,5,True
+2026-11-17,Instagram,Omar,Payment,3,7.2,5,True
+2026-11-17,X,Sara,Return/Refund,18,10.5,5,True
+2026-11-17,Email,Ali,Return/Refund,40,10.2,3,True
+2026-11-17,Instagram,Omar,Delivery,12,7.2,4,True
+2026-11-18,Instagram,Yousef,Return/Refund,25,7.5,3,True
+2026-11-18,TikTok,Sara,Delivery,40,7.0,3,True
+2026-11-18,Instagram,Noor,App issue,13,6.5,4,True
+2026-11-18,TikTok,Sara,App issue,54,9.5,2,True
+2026-11-18,Instagram,Lina,Return/Refund,30,7.9,5,True
+2026-11-18,X,Sara,Wrong item,21,4.8,3,True
+2026-11-18,Email,Ali,Return/Refund,30,7.9,4,True
+2026-11-18,Instagram,Omar,Return/Refund,5,8.8,5,True
+2026-11-18,Instagram,Ali,Delivery,11,5.0,5,True
+2026-11-18,TikTok,Noor,Payment,33,8.2,5,True
+2026-11-18,X,Lina,App issue,28,6.3,4,True
+2026-11-18,TikTok,Sara,Delivery,24,7.1,5,True
+2026-11-18,TikTok,Lina,Delivery,57,10.8,5,True
+2026-11-18,X,Noor,Delivery,12,6.8,5,True
+2026-11-18,TikTok,Sara,Delivery,35,9.3,4,True
+2026-11-18,Email,Sara,Wrong item,13,4.6,4,True
+2026-11-18,Instagram,Yousef,Payment,35,6.9,4,True
+2026-11-18,Email,Ali,Delivery,2,7.5,5,True
+2026-11-18,Instagram,Lina,Wrong item,34,10.7,3,True
+2026-11-18,Instagram,Ali,Wrong item,33,7.9,5,True
+2026-11-18,X,Yousef,Return/Refund,27,11.9,3,True
+2026-11-18,TikTok,Sara,Wrong item,50,5.6,4,True
+2026-11-18,X,Omar,Wrong item,17,9.6,5,True
+2026-11-18,TikTok,Yousef,Delivery,49,4.6,3,True
+2026-11-18,TikTok,Sara,Wrong item,48,7.7,3,True
+2026-11-18,X,Noor,Return/Refund,37,6.5,5,True
+2026-11-18,X,Noor,Return/Refund,19,7.2,5,True
+2026-11-18,X,Omar,Delivery,24,9.7,4,True
+2026-11-18,Instagram,Noor,Delivery,45,8.8,4,True
+2026-11-18,TikTok,Yousef,Delivery,51,11.5,3,True
+2026-11-18,Instagram,Omar,Delivery,43,15.5,3,True
+2026-11-18,Instagram,Omar,Wrong item,45,6.6,4,True
+2026-11-18,Email,Yousef,Delivery,18,9.3,4,True
+2026-11-18,TikTok,Yousef,Wrong item,48,10.8,3,True
+2026-11-18,X,Ali,Delivery,11,10.9,4,True
+2026-11-18,TikTok,Omar,Delivery,51,9.6,3,True
+2026-11-18,Instagram,Ali,Delivery,34,6.4,4,True
+2026-11-18,X,Yousef,Payment,27,7.1,3,True
+2026-11-18,Instagram,Yousef,Return/Refund,41,2.0,4,True
+2026-11-18,Instagram,Yousef,Delivery,20,7.1,5,True
+2026-11-18,Instagram,Yousef,Return/Refund,19,8.1,5,True
+2026-11-18,Instagram,Omar,Delivery,22,12.8,5,True
+2026-11-18,Instagram,Ali,Wrong item,20,13.3,4,True
+2026-11-18,Instagram,Noor,Delivery,28,6.2,5,True
+2026-11-18,X,Lina,Return/Refund,12,12.2,5,True
+2026-11-18,TikTok,Ali,Delivery,56,7.2,3,True
+2026-11-18,Email,Yousef,Delivery,55,7.0,3,True
+2026-11-18,X,Sara,Delivery,28,8.9,5,True
+2026-11-19,Email,Noor,Delivery,43,9.3,4,True
+2026-11-19,TikTok,Lina,App issue,39,6.5,3,True
+2026-11-19,Instagram,Noor,Return/Refund,47,4.2,4,True
+2026-11-19,X,Omar,Return/Refund,27,6.4,3,True
+2026-11-19,Instagram,Ali,Delivery,17,6.0,4,True
+2026-11-19,Instagram,Yousef,App issue,24,6.8,5,True
+2026-11-19,Instagram,Noor,Wrong item,28,9.4,4,True
+2026-11-19,Email,Sara,Payment,39,7.3,4,True
+2026-11-19,Instagram,Omar,App issue,15,6.3,4,True
+2026-11-19,Email,Ali,Delivery,23,7.6,5,True
+2026-11-19,Instagram,Lina,Payment,45,4.9,5,True
+2026-11-19,Instagram,Sara,Delivery,26,9.0,4,True
+2026-11-19,Instagram,Omar,Payment,11,9.2,5,True
+2026-11-19,TikTok,Noor,App issue,78,8.7,3,False
+2026-11-19,Instagram,Lina,App issue,2,6.1,5,True
+2026-11-19,X,Noor,Return/Refund,28,8.1,5,True
+2026-11-19,X,Ali,Delivery,36,6.6,4,True
+2026-11-19,Instagram,Lina,Delivery,17,6.2,4,True
+2026-11-19,Instagram,Ali,Delivery,2,11.3,4,True
+2026-11-19,Email,Sara,Wrong item,35,8.6,3,True
+2026-11-19,Instagram,Omar,Payment,2,9.0,5,True
+2026-11-19,Instagram,Omar,App issue,8,12.5,5,True
+2026-11-19,Email,Omar,App issue,52,12.0,5,True
+2026-11-19,X,Omar,App issue,14,8.0,4,True
+2026-11-19,X,Omar,Wrong item,38,6.1,5,True
+2026-11-19,Email,Noor,Wrong item,47,4.2,2,True
+2026-11-19,Instagram,Ali,App issue,19,4.4,5,True
+2026-11-19,TikTok,Sara,Return/Refund,29,8.2,3,True
+2026-11-19,Instagram,Omar,Payment,2,10.2,5,True
+2026-11-19,X,Noor,Return/Refund,22,7.8,5,True
+2026-11-19,Instagram,Noor,Delivery,19,4.6,3,True
+2026-11-19,Instagram,Sara,Delivery,12,9.0,5,True
+2026-11-19,Instagram,Noor,App issue,17,4.7,2,True
+2026-11-19,Email,Ali,Return/Refund,47,3.7,3,True
+2026-11-19,Instagram,Omar,App issue,16,12.3,3,True
+2026-11-19,TikTok,Lina,App issue,54,5.1,3,True
+2026-11-19,Instagram,Ali,Payment,63,6.5,2,False
+2026-11-19,Instagram,Yousef,Payment,33,9.0,4,True
+2026-11-19,TikTok,Sara,Delivery,39,11.3,3,True
+2026-11-19,TikTok,Yousef,Wrong item,66,6.5,1,False
+2026-11-19,Instagram,Lina,Wrong item,13,8.2,5,True
+2026-11-19,TikTok,Noor,Wrong item,59,8.0,4,True
+2026-11-20,X,Omar,Payment,2,10.5,4,True
+2026-11-20,X,Lina,App issue,10,6.5,3,True
+2026-11-20,Email,Noor,Return/Refund,26,10.3,4,True
+2026-11-20,Email,Yousef,Delivery,36,5.6,3,True
+2026-11-20,X,Noor,Delivery,6,8.0,5,True
+2026-11-20,TikTok,Omar,Delivery,35,11.4,4,True
+2026-11-20,Email,Yousef,App issue,52,10.3,4,True
+2026-11-20,Instagram,Sara,Return/Refund,22,9.8,4,True
+2026-11-20,Instagram,Lina,Return/Refund,2,7.6,5,True
+2026-11-20,Instagram,Sara,Delivery,43,6.0,4,True
+2026-11-20,TikTok,Sara,Return/Refund,37,14.2,4,True
+2026-11-20,Email,Sara,Return/Refund,33,6.8,2,True
+2026-11-20,TikTok,Sara,Payment,59,5.5,4,True
+2026-11-20,Email,Ali,Delivery,55,9.5,3,True
+2026-11-20,TikTok,Lina,App issue,34,9.5,5,True
+2026-11-20,X,Lina,Delivery,3,9.2,4,True
+2026-11-20,Email,Yousef,Delivery,40,5.3,3,True
+2026-11-20,Instagram,Omar,Wrong item,21,10.3,4,True
+2026-11-20,Instagram,Lina,Return/Refund,2,8.9,5,True
+2026-11-20,Email,Ali,Delivery,23,10.4,4,True
+2026-11-20,X,Omar,Delivery,28,7.8,3,True
+2026-11-20,Email,Noor,Return/Refund,28,7.0,4,True
+2026-11-20,Instagram,Omar,Delivery,26,4.0,5,True
+2026-11-20,Email,Omar,Return/Refund,53,7.7,3,True
+2026-11-20,Email,Lina,Delivery,31,13.4,3,True
+2026-11-20,TikTok,Noor,Payment,48,4.0,3,True
+2026-11-20,X,Ali,Return/Refund,18,10.4,4,True
+2026-11-20,TikTok,Ali,Delivery,41,12.8,3,True
+2026-11-20,Email,Yousef,Return/Refund,36,3.7,4,True
+2026-11-20,Instagram,Lina,Delivery,7,9.7,3,True
+2026-11-20,Email,Omar,Delivery,54,7.3,3,True
+2026-11-20,Instagram,Sara,App issue,2,8.3,5,True
+2026-11-20,TikTok,Noor,App issue,53,9.9,5,True
+2026-11-20,Instagram,Ali,Delivery,27,9.6,4,True
+2026-11-20,Email,Noor,Payment,44,11.3,3,True
+2026-11-20,Email,Ali,Delivery,29,8.1,3,True
+2026-11-20,Email,Noor,App issue,70,2.4,3,False
+2026-11-20,Instagram,Yousef,Return/Refund,14,7.4,4,True
+2026-11-20,TikTok,Sara,Wrong item,54,9.3,3,True
+2026-11-20,Instagram,Ali,Delivery,33,8.7,4,True
+2026-11-20,X,Lina,Delivery,21,10.2,5,True
+2026-11-20,X,Lina,Return/Refund,27,9.6,4,True
+2026-11-20,Instagram,Lina,App issue,3,6.5,5,True
+2026-11-20,Instagram,Noor,Delivery,31,5.0,4,True
+2026-11-20,Instagram,Sara,Delivery,47,3.7,2,True
+2026-11-20,Email,Noor,Wrong item,37,7.4,4,True
+2026-11-20,X,Noor,Return/Refund,13,6.5,5,True
+2026-11-20,Instagram,Omar,Return/Refund,19,6.9,4,True
+2026-11-20,Email,Yousef,Delivery,39,8.7,4,True
+2026-11-20,Instagram,Noor,Return/Refund,46,4.4,3,True
+2026-11-21,Email,Noor,Return/Refund,51,7.4,5,True
+2026-11-21,Instagram,Sara,Return/Refund,19,4.5,5,True
+2026-11-21,Email,Lina,Payment,35,9.7,3,True
+2026-11-21,Email,Omar,Wrong item,22,8.9,4,True
+2026-11-21,Instagram,Yousef,Payment,37,3.6,4,True
+2026-11-21,X,Yousef,Delivery,8,3.0,5,True
+2026-11-21,TikTok,Ali,Return/Refund,52,7.0,4,True
+2026-11-21,TikTok,Lina,Delivery,55,11.5,4,True
+2026-11-21,TikTok,Lina,Wrong item,46,4.9,5,True
+2026-11-21,Email,Lina,Delivery,42,7.2,5,True
+2026-11-21,Instagram,Sara,App issue,14,6.0,4,True
+2026-11-21,Email,Ali,App issue,44,9.8,3,True
+2026-11-21,Instagram,Lina,App issue,2,6.9,4,True
+2026-11-21,X,Noor,Delivery,3,7.0,5,True
+2026-11-21,Email,Omar,App issue,40,8.6,3,True
+2026-11-21,Email,Sara,Wrong item,19,8.4,4,True
+2026-11-21,Instagram,Sara,Delivery,2,10.2,4,True
+2026-11-21,X,Ali,Payment,52,10.3,3,True
+2026-11-21,X,Sara,Return/Refund,2,4.4,5,True
+2026-11-21,Email,Lina,Delivery,29,8.9,5,True
+2026-11-21,Email,Lina,Delivery,47,8.9,3,True
+2026-11-21,Email,Noor,Delivery,62,7.8,4,False
+2026-11-21,Instagram,Sara,Delivery,43,6.7,3,True
+2026-11-21,Instagram,Sara,Return/Refund,15,10.3,5,True
+2026-11-21,X,Yousef,Return/Refund,18,8.9,4,True
+2026-11-21,Instagram,Omar,Return/Refund,7,7.1,5,True
+2026-11-21,Email,Yousef,Delivery,18,7.4,4,True
+2026-11-21,X,Ali,Delivery,33,12.8,4,True
+2026-11-21,TikTok,Yousef,Delivery,55,7.1,4,True
+2026-11-21,Instagram,Lina,Delivery,46,11.1,4,True
+2026-11-21,Instagram,Noor,Delivery,22,8.6,3,True
+2026-11-21,TikTok,Lina,App issue,37,8.7,3,True
+2026-11-21,Email,Yousef,Payment,44,2.8,4,True
+2026-11-22,Instagram,Omar,Delivery,21,5.4,3,True
+2026-11-22,Email,Noor,Return/Refund,30,11.2,4,True
+2026-11-22,Instagram,Omar,Payment,14,11.1,5,True
+2026-11-22,Instagram,Yousef,Delivery,30,6.1,4,True
+2026-11-22,Email,Lina,Delivery,53,6.1,3,True
+2026-11-22,TikTok,Sara,Return/Refund,97,8.5,3,False
+2026-11-22,Instagram,Sara,App issue,58,4.1,4,True
+2026-11-22,Email,Noor,Payment,51,11.6,4,True
+2026-11-22,Instagram,Ali,App issue,19,9.3,4,True
+2026-11-22,X,Lina,Delivery,6,6.3,5,True
+2026-11-22,TikTok,Noor,Wrong item,82,8.8,2,False
+2026-11-22,X,Noor,Payment,21,5.4,4,True
+2026-11-22,X,Ali,Delivery,14,10.7,5,True
+2026-11-22,Email,Ali,Delivery,49,6.8,4,True
+2026-11-22,X,Omar,Delivery,27,7.3,4,True
+2026-11-22,Email,Omar,Delivery,36,6.4,3,True
+2026-11-22,Email,Ali,Payment,51,10.5,4,True
+2026-11-22,Instagram,Lina,Delivery,14,8.2,4,True
+2026-11-22,X,Ali,Delivery,15,9.4,4,True
+2026-11-22,Instagram,Yousef,Delivery,5,8.5,5,True
+2026-11-22,Instagram,Yousef,App issue,28,8.5,3,True
+2026-11-22,Instagram,Lina,App issue,21,11.9,4,True
+2026-11-22,Instagram,Sara,Wrong item,18,9.8,4,True
+2026-11-22,Email,Omar,Payment,46,8.4,4,True
+2026-11-22,TikTok,Ali,Payment,55,11.2,3,True
+2026-11-22,Instagram,Lina,Return/Refund,34,3.9,4,True
+2026-11-22,Instagram,Ali,App issue,42,7.6,4,True
+2026-11-22,Instagram,Sara,Wrong item,29,5.8,4,True
+2026-11-22,Instagram,Lina,Delivery,26,6.7,5,True
+2026-11-22,TikTok,Noor,Return/Refund,81,9.4,3,False
+2026-11-22,Instagram,Yousef,App issue,17,4.2,4,True
+2026-11-22,TikTok,Omar,Delivery,67,13.5,2,False
+2026-11-23,Email,Sara,Payment,45,7.6,4,True
+2026-11-23,Email,Noor,Delivery,23,10.9,4,True
+2026-11-23,Email,Yousef,Payment,23,10.3,5,True
+2026-11-23,Instagram,Yousef,Delivery,29,12.1,3,True
+2026-11-23,Instagram,Omar,Delivery,21,6.4,5,True
+2026-11-23,Instagram,Lina,App issue,18,10.7,4,True
+2026-11-23,Instagram,Ali,Return/Refund,31,8.8,4,True
+2026-11-23,Instagram,Lina,Delivery,12,12.3,4,True
+2026-11-23,Email,Noor,App issue,44,8.5,4,True
+2026-11-23,X,Yousef,Return/Refund,40,6.5,3,True
+2026-11-23,Instagram,Lina,App issue,24,8.2,4,True
+2026-11-23,Instagram,Noor,Payment,7,5.6,4,True
+2026-11-23,Instagram,Sara,Delivery,18,8.6,4,True
+2026-11-23,Email,Lina,Wrong item,34,8.4,5,True
+2026-11-23,Instagram,Sara,Return/Refund,2,13.0,5,True
+2026-11-23,Instagram,Omar,Payment,47,6.6,4,True
+2026-11-23,TikTok,Yousef,Wrong item,64,6.2,4,False
+2026-11-23,X,Sara,Return/Refund,2,7.2,5,True
+2026-11-23,TikTok,Ali,Delivery,60,7.0,4,True
+2026-11-23,Instagram,Ali,Delivery,43,7.1,4,True
+2026-11-23,X,Noor,Delivery,28,12.9,4,True
+2026-11-23,X,Lina,Wrong item,2,7.9,5,True
+2026-11-23,Email,Sara,Delivery,53,8.6,4,True
+2026-11-23,Email,Lina,Return/Refund,26,6.0,4,True
+2026-11-23,Instagram,Sara,Delivery,31,9.6,4,True
+2026-11-23,Instagram,Yousef,Payment,26,8.4,3,True
+2026-11-23,Instagram,Noor,Return/Refund,16,3.8,5,True
+2026-11-23,Instagram,Yousef,Delivery,41,7.3,5,True
+2026-11-23,Email,Omar,App issue,51,8.4,4,True
+2026-11-23,Email,Omar,Delivery,28,10.2,5,True
+2026-11-23,X,Sara,Return/Refund,13,8.0,4,True
+2026-11-23,X,Omar,Payment,16,16.0,5,True
+2026-11-23,X,Omar,Wrong item,57,8.2,4,True
+2026-11-23,Email,Noor,Return/Refund,56,9.4,3,True
+2026-11-23,TikTok,Noor,Wrong item,76,8.4,3,False
+2026-11-23,TikTok,Noor,Payment,41,6.9,4,True
+2026-11-23,X,Yousef,Delivery,28,9.9,5,True
+2026-11-23,Instagram,Omar,Return/Refund,2,8.8,5,True
+2026-11-23,X,Ali,App issue,52,7.7,4,True
+2026-11-23,Email,Sara,App issue,41,7.4,3,True
+2026-11-23,Instagram,Sara,Return/Refund,13,11.6,4,True
+2026-11-23,Instagram,Yousef,Delivery,18,11.5,4,True
+2026-11-23,X,Ali,Wrong item,19,11.8,4,True
+2026-11-23,TikTok,Noor,Delivery,55,7.2,2,True
+2026-11-24,Email,Noor,App issue,31,7.7,4,True
+2026-11-24,Email,Noor,Delivery,32,6.1,3,True
+2026-11-24,TikTok,Sara,Return/Refund,58,9.4,3,True
+2026-11-24,Email,Omar,Return/Refund,36,12.2,5,True
+2026-11-24,Instagram,Yousef,Payment,19,9.7,5,True
+2026-11-24,TikTok,Yousef,Wrong item,46,8.8,4,True
+2026-11-24,Email,Omar,Return/Refund,49,4.7,2,True
+2026-11-24,Instagram,Lina,App issue,13,4.0,3,True
+2026-11-24,Instagram,Ali,Wrong item,27,6.8,5,True
+2026-11-24,Email,Lina,Delivery,31,9.7,4,True
+2026-11-24,Email,Sara,Payment,30,8.4,2,True
+2026-11-24,Instagram,Omar,Delivery,40,6.5,4,True
+2026-11-24,X,Ali,App issue,19,5.2,5,True
+2026-11-24,TikTok,Lina,App issue,40,11.9,4,True
+2026-11-24,Instagram,Noor,Delivery,51,5.2,3,True
+2026-11-24,X,Omar,Delivery,11,9.5,4,True
+2026-11-24,X,Sara,Return/Refund,19,4.4,4,True
+2026-11-24,X,Omar,Return/Refund,44,5.7,3,True
+2026-11-24,Email,Lina,Return/Refund,45,13.7,4,True
+2026-11-24,Email,Sara,Payment,25,8.8,4,True
+2026-11-24,Instagram,Yousef,Delivery,2,8.4,4,True
+2026-11-24,Instagram,Omar,Return/Refund,2,11.3,4,True
+2026-11-24,Email,Omar,App issue,64,8.2,4,False
+2026-11-24,Email,Ali,Wrong item,46,8.1,4,True
+2026-11-24,Instagram,Ali,Payment,7,4.6,4,True
+2026-11-24,TikTok,Lina,Delivery,39,5.1,4,True
+2026-11-24,Email,Ali,Return/Refund,20,7.5,4,True
+2026-11-24,Instagram,Sara,Payment,32,13.3,5,True
+2026-11-24,Email,Yousef,Wrong item,62,10.5,3,False
+2026-11-24,Instagram,Sara,Delivery,38,9.5,3,True
+2026-11-24,Email,Lina,App issue,24,6.0,5,True
+2026-11-24,X,Noor,Wrong item,63,11.5,2,False
+2026-11-24,X,Sara,App issue,24,8.7,4,True
+2026-11-24,Instagram,Ali,Delivery,19,10.4,4,True
+2026-11-24,Email,Omar,Payment,41,7.7,5,True
+2026-11-24,TikTok,Yousef,Delivery,68,4.7,2,False
+2026-11-25,Instagram,Lina,Delivery,17,10.6,4,True
+2026-11-25,Instagram,Lina,Delivery,27,4.9,5,True
+2026-11-25,Email,Ali,Payment,50,8.1,3,True
+2026-11-25,X,Yousef,Delivery,18,9.4,3,True
+2026-11-25,Instagram,Ali,Delivery,25,3.3,3,True
+2026-11-25,Instagram,Lina,App issue,2,6.7,5,True
+2026-11-25,TikTok,Omar,Return/Refund,46,7.6,4,True
+2026-11-25,Instagram,Lina,App issue,12,7.8,5,True
+2026-11-25,X,Ali,Delivery,25,6.5,3,True
+2026-11-25,TikTok,Sara,Delivery,45,9.4,4,True
+2026-11-25,X,Noor,Wrong item,53,8.4,3,True
+2026-11-25,Email,Lina,Delivery,30,8.9,5,True
+2026-11-25,TikTok,Sara,Delivery,52,10.9,4,True
+2026-11-25,Instagram,Ali,Delivery,14,7.6,4,True
+2026-11-25,TikTok,Sara,Wrong item,47,7.4,4,True
+2026-11-25,TikTok,Noor,Delivery,47,11.8,3,True
+2026-11-25,Instagram,Lina,Wrong item,30,5.8,4,True
+2026-11-25,TikTok,Omar,Delivery,36,5.7,4,True
+2026-11-25,X,Yousef,Return/Refund,52,8.0,4,True
+2026-11-25,Instagram,Omar,Delivery,26,11.5,4,True
+2026-11-25,Instagram,Omar,Delivery,13,8.5,4,True
+2026-11-25,X,Noor,Return/Refund,40,8.4,3,True
+2026-11-25,Instagram,Lina,Payment,19,10.1,4,True
+2026-11-25,Email,Yousef,Return/Refund,75,3.2,3,False
+2026-11-25,Instagram,Noor,Wrong item,27,8.9,4,True
+2026-11-25,Instagram,Noor,Return/Refund,30,9.1,4,True
+2026-11-25,TikTok,Ali,Payment,46,5.4,3,True
+2026-11-25,X,Ali,Delivery,44,11.6,5,True
+2026-11-25,X,Sara,Return/Refund,38,12.4,4,True
+2026-11-25,Instagram,Lina,Return/Refund,20,4.3,5,True
+2026-11-25,Instagram,Omar,App issue,15,2.8,5,True
+2026-11-25,X,Lina,Wrong item,18,7.5,4,True
+2026-11-25,Instagram,Sara,App issue,26,7.8,4,True
+2026-11-25,Email,Lina,App issue,47,10.0,3,True
+2026-11-25,X,Ali,App issue,35,10.3,4,True
+2026-11-25,Email,Lina,Return/Refund,57,9.8,2,True
+2026-11-25,Email,Sara,Return/Refund,26,6.1,4,True
+2026-11-25,Instagram,Noor,Wrong item,38,12.8,3,True
+2026-11-25,X,Lina,Delivery,20,5.9,4,True
+2026-11-25,Instagram,Ali,Delivery,28,6.9,4,True
+2026-11-25,Instagram,Sara,Delivery,22,6.5,5,True
+2026-11-26,Email,Omar,Delivery,40,14.2,3,True
+2026-11-26,Instagram,Omar,Delivery,27,9.4,4,True
+2026-11-26,Email,Omar,Delivery,25,10.2,5,True
+2026-11-26,Instagram,Sara,App issue,34,6.9,4,True
+2026-11-26,Instagram,Lina,Return/Refund,15,7.6,4,True
+2026-11-26,TikTok,Noor,Delivery,27,6.9,5,True
+2026-11-26,X,Omar,Delivery,67,5.8,3,False
+2026-11-26,Instagram,Lina,Delivery,31,8.0,4,True
+2026-11-26,Instagram,Sara,Delivery,17,9.0,3,True
+2026-11-26,X,Lina,App issue,28,8.8,4,True
+2026-11-26,X,Ali,Payment,53,10.1,2,True
+2026-11-26,TikTok,Ali,App issue,38,6.2,4,True
+2026-11-26,X,Sara,Wrong item,33,9.0,4,True
+2026-11-26,Email,Sara,Payment,29,10.5,4,True
+2026-11-26,TikTok,Lina,Delivery,86,6.9,3,False
+2026-11-26,X,Lina,Payment,16,4.1,4,True
+2026-11-26,Instagram,Omar,Delivery,18,9.3,5,True
+2026-11-26,X,Omar,App issue,15,6.4,4,True
+2026-11-26,TikTok,Noor,Payment,60,6.3,3,True
+2026-11-26,Instagram,Sara,Delivery,2,6.2,5,True
+2026-11-26,Email,Yousef,Wrong item,51,9.1,3,True
+2026-11-26,Instagram,Lina,Delivery,46,6.4,5,True
+2026-11-26,X,Lina,Payment,2,7.1,4,True
+2026-11-26,Instagram,Noor,App issue,12,8.5,4,True
+2026-11-26,Email,Sara,App issue,54,9.0,4,True
+2026-11-26,X,Omar,Payment,17,9.3,4,True
+2026-11-26,Email,Noor,Wrong item,36,6.9,2,True
+2026-11-26,Instagram,Sara,Delivery,38,5.4,4,True
+2026-11-26,Email,Noor,Return/Refund,27,11.7,4,True
+2026-11-26,X,Yousef,App issue,20,7.7,4,True
+2026-11-26,X,Yousef,Return/Refund,24,6.3,4,True
+2026-11-26,Instagram,Omar,App issue,33,4.0,5,True
+2026-11-26,X,Noor,Payment,9,7.9,4,True
+2026-11-26,Instagram,Noor,Delivery,9,8.5,5,True
+2026-11-26,Email,Omar,Delivery,26,9.5,4,True
+2026-11-26,Email,Noor,Delivery,65,7.5,4,False
+2026-11-26,Email,Yousef,Delivery,46,8.3,3,True
+2026-11-26,Email,Sara,Payment,48,8.2,3,True
+2026-11-26,Instagram,Omar,App issue,25,10.0,4,True
+2026-11-26,X,Sara,Wrong item,19,10.5,5,True
+2026-11-26,X,Omar,Payment,35,8.2,5,True
+2026-11-26,Instagram,Omar,Return/Refund,20,6.7,4,True
+2026-11-26,Email,Sara,Wrong item,44,6.4,5,True
+2026-11-26,TikTok,Sara,Delivery,59,5.8,3,True
+2026-11-26,TikTok,Omar,Return/Refund,39,10.7,4,True
+2026-11-26,TikTok,Sara,Delivery,48,6.3,3,True
+2026-11-26,Instagram,Noor,Delivery,19,14.2,4,True
+2026-11-26,X,Noor,Delivery,2,9.8,4,True
+2026-11-26,Instagram,Lina,App issue,42,5.4,4,True
+2026-11-26,Instagram,Noor,Delivery,27,9.7,3,True
+2026-11-26,X,Ali,Delivery,23,10.5,5,True
+2026-11-26,Email,Noor,Delivery,28,8.8,4,True
+2026-11-26,TikTok,Noor,Delivery,71,8.1,3,False
+2026-11-26,Email,Omar,Wrong item,27,9.6,5,True
+2026-11-26,TikTok,Noor,Delivery,54,6.7,3,True
+2026-11-26,Instagram,Lina,Delivery,2,6.1,5,True
+2026-11-26,Email,Noor,App issue,58,9.5,5,True
+2026-11-27,TikTok,Omar,Delivery,52,10.5,5,True
+2026-11-27,Instagram,Ali,Return/Refund,13,8.4,5,True
+2026-11-27,X,Noor,Delivery,30,2.0,5,True
+2026-11-27,Instagram,Yousef,Wrong item,21,9.4,5,True
+2026-11-27,X,Noor,App issue,17,10.8,3,True
+2026-11-27,Instagram,Sara,Wrong item,4,10.1,5,True
+2026-11-27,Instagram,Ali,Delivery,7,6.4,4,True
+2026-11-27,TikTok,Ali,Wrong item,76,14.0,2,False
+2026-11-27,Instagram,Sara,Payment,25,8.4,4,True
+2026-11-27,Instagram,Yousef,Return/Refund,19,7.6,4,True
+2026-11-27,Instagram,Lina,Return/Refund,28,6.0,3,True
+2026-11-27,Instagram,Noor,Wrong item,15,7.7,4,True
+2026-11-27,Instagram,Omar,Wrong item,24,8.8,5,True
+2026-11-27,Instagram,Sara,Wrong item,18,4.9,4,True
+2026-11-27,X,Lina,Wrong item,35,8.1,4,True
+2026-11-27,Instagram,Ali,Delivery,30,9.1,4,True
+2026-11-27,TikTok,Ali,Delivery,64,3.2,4,False
+2026-11-27,Instagram,Yousef,Return/Refund,6,7.7,5,True
+2026-11-27,Email,Omar,Return/Refund,35,11.2,5,True
+2026-11-27,Instagram,Noor,Return/Refund,34,6.9,3,True
+2026-11-27,Email,Ali,App issue,21,8.5,3,True
+2026-11-27,X,Omar,Return/Refund,31,8.2,3,True
+2026-11-27,Email,Omar,Delivery,30,7.8,4,True
+2026-11-27,Email,Sara,Delivery,32,11.8,4,True
+2026-11-27,X,Ali,Delivery,38,10.0,3,True
+2026-11-27,Instagram,Omar,Delivery,17,9.1,5,True
+2026-11-27,Instagram,Ali,Payment,16,7.7,5,True
+2026-11-27,TikTok,Noor,Payment,44,6.5,4,True
+2026-11-27,X,Sara,Delivery,16,4.6,5,True
+2026-11-27,Instagram,Noor,Return/Refund,28,9.8,4,True
+2026-11-27,Email,Ali,App issue,7,7.2,5,True
+2026-11-27,Email,Noor,Delivery,36,9.2,4,True
+2026-11-27,TikTok,Omar,App issue,55,11.1,4,True
+2026-11-27,Instagram,Yousef,Payment,36,8.5,4,True
+2026-11-27,TikTok,Ali,Delivery,42,8.6,5,True
+2026-11-27,Instagram,Lina,Delivery,5,12.1,5,True
+2026-11-27,X,Ali,Wrong item,13,10.0,4,True
+2026-11-27,X,Lina,App issue,22,5.8,5,True
+2026-11-27,TikTok,Omar,Return/Refund,51,6.0,3,True
+2026-11-27,Email,Noor,Payment,19,6.1,4,True
+2026-11-27,X,Sara,Return/Refund,41,5.9,3,True
+2026-11-27,Instagram,Omar,App issue,21,9.9,3,True
+2026-11-27,Instagram,Ali,Delivery,18,9.9,4,True
+2026-11-27,Email,Omar,Payment,40,7.1,4,True
+2026-11-27,TikTok,Sara,Wrong item,42,5.9,3,True
+2026-11-27,X,Noor,Return/Refund,15,6.0,5,True
+2026-11-27,Email,Yousef,Return/Refund,58,11.6,4,True
+2026-11-27,Instagram,Ali,Return/Refund,19,10.4,5,True
+2026-11-27,Instagram,Ali,Return/Refund,51,12.3,3,True
+2026-11-27,Email,Omar,App issue,37,6.1,5,True
+2026-11-27,X,Omar,Return/Refund,43,9.6,3,True
+2026-11-28,Instagram,Yousef,Return/Refund,16,5.9,4,True
+2026-11-28,Instagram,Omar,Return/Refund,14,8.7,4,True
+2026-11-28,X,Ali,Payment,15,7.0,4,True
+2026-11-28,Instagram,Ali,Wrong item,21,6.3,3,True
+2026-11-28,X,Lina,Delivery,38,12.1,4,True
+2026-11-28,TikTok,Noor,Delivery,61,8.3,3,False
+2026-11-28,Email,Ali,App issue,35,9.2,4,True
+2026-11-28,Instagram,Ali,Delivery,25,7.0,3,True
+2026-11-28,TikTok,Omar,Wrong item,65,7.9,3,False
+2026-11-28,Email,Lina,Payment,36,8.9,5,True
+2026-11-28,Email,Omar,Wrong item,25,9.3,4,True
+2026-11-28,X,Noor,App issue,12,10.4,5,True
+2026-11-28,X,Lina,Return/Refund,45,10.4,4,True
+2026-11-28,Instagram,Sara,Return/Refund,11,4.1,4,True
+2026-11-28,X,Omar,Delivery,2,6.4,4,True
+2026-11-28,Instagram,Omar,Wrong item,15,4.2,5,True
+2026-11-28,Instagram,Ali,Wrong item,27,12.2,5,True
+2026-11-28,Instagram,Noor,Delivery,12,10.7,5,True
+2026-11-28,Instagram,Sara,Return/Refund,16,7.3,4,True
+2026-11-28,Instagram,Sara,App issue,17,11.8,5,True
+2026-11-28,TikTok,Sara,Delivery,67,6.3,3,False
+2026-11-28,X,Noor,Delivery,36,5.2,4,True
+2026-11-28,X,Lina,Return/Refund,35,7.8,4,True
+2026-11-28,Instagram,Sara,Return/Refund,20,9.6,5,True
+2026-11-28,Instagram,Sara,Payment,32,8.9,5,True
+2026-11-28,TikTok,Ali,Delivery,50,6.9,4,True
+2026-11-28,Email,Noor,Payment,48,11.7,3,True
+2026-11-28,Email,Sara,Delivery,35,5.6,4,True
+2026-11-28,Email,Lina,App issue,33,8.9,5,True
+2026-11-28,X,Noor,Return/Refund,19,3.6,4,True
+2026-11-28,TikTok,Yousef,Return/Refund,46,7.1,3,True
+2026-11-28,TikTok,Noor,Delivery,46,8.0,2,True
+2026-11-28,X,Yousef,App issue,47,11.9,4,True
+2026-11-28,Instagram,Ali,App issue,33,9.6,4,True
+2026-11-28,TikTok,Ali,Payment,56,7.5,3,True
+2026-11-28,Instagram,Yousef,App issue,41,8.9,4,True
+2026-11-28,Instagram,Sara,Delivery,29,10.2,5,True
+2026-11-28,Instagram,Yousef,App issue,33,10.5,4,True
+2026-11-28,Instagram,Noor,Wrong item,50,9.3,3,True
+2026-11-28,TikTok,Noor,Payment,65,5.9,4,False
+2026-11-28,Instagram,Sara,Wrong item,57,4.1,3,True
+2026-11-28,Instagram,Sara,Delivery,2,6.2,5,True
+2026-11-28,Instagram,Lina,App issue,17,8.5,4,True
+2026-11-29,X,Omar,App issue,15,7.3,4,True
+2026-11-29,Email,Lina,Payment,32,7.4,5,True
+2026-11-29,Email,Noor,Wrong item,10,10.7,5,True
+2026-11-29,Instagram,Ali,Delivery,9,6.5,4,True
+2026-11-29,X,Omar,Delivery,11,11.4,4,True
+2026-11-29,Instagram,Lina,Wrong item,25,5.9,4,True
+2026-11-29,X,Lina,Wrong item,31,8.4,5,True
+2026-11-29,Email,Omar,Payment,30,8.4,5,True
+2026-11-29,Instagram,Sara,Delivery,18,10.8,3,True
+2026-11-29,Email,Yousef,App issue,54,6.7,4,True
+2026-11-29,X,Omar,Wrong item,20,8.7,5,True
+2026-11-29,Instagram,Noor,App issue,29,8.0,4,True
+2026-11-29,Instagram,Ali,Payment,29,8.6,4,True
+2026-11-29,TikTok,Yousef,Return/Refund,43,8.8,5,True
+2026-11-29,X,Sara,Return/Refund,33,5.9,5,True
+2026-11-29,Instagram,Yousef,Return/Refund,2,5.8,4,True
+2026-11-29,Instagram,Omar,Delivery,63,3.9,5,False
+2026-11-29,Instagram,Ali,Delivery,22,11.2,3,True
+2026-11-29,X,Yousef,Payment,40,6.8,3,True
+2026-11-29,TikTok,Yousef,Wrong item,77,6.2,3,False
+2026-11-29,Instagram,Noor,Payment,29,7.1,4,True
+2026-11-29,X,Ali,Delivery,21,5.2,5,True
+2026-11-29,Instagram,Ali,Delivery,35,6.6,4,True
+2026-11-29,Instagram,Ali,Return/Refund,28,7.5,3,True
+2026-11-29,Email,Sara,Wrong item,24,8.7,4,True
+2026-11-29,Instagram,Ali,Delivery,45,9.7,5,True
+2026-11-29,TikTok,Yousef,Return/Refund,49,5.1,4,True
+2026-11-29,X,Omar,Return/Refund,32,10.3,5,True
+2026-11-29,TikTok,Sara,Delivery,49,8.2,4,True
+2026-11-29,TikTok,Lina,Wrong item,56,5.9,4,True
+2026-11-29,TikTok,Sara,Return/Refund,53,11.6,3,True
+2026-11-29,X,Ali,Delivery,9,4.5,4,True
+2026-11-29,TikTok,Omar,Return/Refund,45,10.1,3,True
+2026-11-29,X,Lina,Return/Refund,20,5.1,5,True
+2026-11-29,X,Sara,App issue,25,6.1,5,True
+2026-11-29,Email,Omar,Payment,43,10.5,2,True
+2026-11-29,TikTok,Yousef,Delivery,77,10.0,3,False
+2026-11-29,Instagram,Yousef,Delivery,45,8.7,4,True
+2026-11-29,Email,Yousef,App issue,52,4.5,3,True
+2026-11-29,X,Omar,Return/Refund,40,9.8,4,True
+2026-11-29,Email,Noor,Wrong item,33,8.7,3,True
+2026-11-30,Email,Sara,Payment,44,9.9,4,True
+2026-11-30,Instagram,Ali,App issue,28,11.6,4,True
+2026-11-30,Instagram,Sara,Delivery,57,7.7,4,True
+2026-11-30,Instagram,Ali,App issue,28,5.6,4,True
+2026-11-30,Email,Ali,Return/Refund,44,10.0,2,True
+2026-11-30,X,Sara,Payment,6,12.3,4,True
+2026-11-30,TikTok,Ali,Return/Refund,44,8.2,3,True
+2026-11-30,Email,Yousef,Delivery,49,5.0,4,True
+2026-11-30,Instagram,Omar,Wrong item,53,2.1,4,True
+2026-11-30,Instagram,Omar,Payment,2,7.9,5,True
+2026-11-30,X,Lina,Payment,18,10.0,5,True
+2026-11-30,X,Omar,Delivery,8,5.3,5,True
+2026-11-30,TikTok,Omar,Return/Refund,49,2.8,3,True
+2026-11-30,Instagram,Ali,Return/Refund,29,9.4,3,True
+2026-11-30,X,Lina,Return/Refund,25,10.3,3,True
+2026-11-30,Email,Sara,Delivery,43,9.2,4,True
+2026-11-30,Email,Omar,Payment,16,6.8,5,True
+2026-11-30,Instagram,Yousef,Delivery,20,8.0,4,True
+2026-11-30,TikTok,Omar,Delivery,69,3.1,3,False
+2026-11-30,Email,Lina,Return/Refund,20,6.8,5,True
+2026-11-30,X,Yousef,Payment,14,9.8,4,True
+2026-11-30,Instagram,Yousef,Delivery,5,5.7,4,True
+2026-11-30,Email,Lina,App issue,30,7.8,5,True
+2026-11-30,Instagram,Lina,App issue,2,8.9,5,True
+2026-11-30,Email,Omar,Payment,16,6.3,5,True
+2026-11-30,Email,Noor,Delivery,46,7.6,5,True
+2026-11-30,Instagram,Lina,Wrong item,35,7.1,4,True
+2026-11-30,TikTok,Noor,Delivery,34,5.4,5,True
+2026-11-30,X,Omar,Wrong item,30,9.4,4,True
+2026-12-01,TikTok,Yousef,Delivery,37,7.9,4,True
+2026-12-01,Email,Noor,Delivery,51,9.7,3,True
+2026-12-01,Instagram,Omar,Payment,5,7.9,3,True
+2026-12-01,X,Omar,Delivery,18,7.9,4,True
+2026-12-01,Instagram,Noor,Wrong item,23,4.7,4,True
+2026-12-01,Instagram,Sara,Delivery,26,8.4,4,True
+2026-12-01,Instagram,Noor,Delivery,10,4.9,4,True
+2026-12-01,TikTok,Omar,App issue,61,4.4,2,False
+2026-12-01,X,Omar,App issue,23,8.0,4,True
+2026-12-01,Instagram,Lina,Delivery,32,11.4,4,True
+2026-12-01,TikTok,Lina,Delivery,42,9.6,4,True
+2026-12-01,TikTok,Omar,Delivery,61,5.5,4,False
+2026-12-01,Instagram,Lina,Payment,15,5.0,4,True
+2026-12-01,Instagram,Sara,App issue,8,6.6,5,True
+2026-12-01,TikTok,Noor,Delivery,57,4.8,3,True
+2026-12-01,TikTok,Omar,Delivery,39,10.8,4,True
+2026-12-01,X,Omar,Delivery,25,2.0,3,True
+2026-12-01,TikTok,Lina,Payment,70,5.8,4,False
+2026-12-01,Instagram,Sara,Payment,29,7.1,4,True
+2026-12-01,X,Omar,Return/Refund,18,7.7,4,True
+2026-12-01,Email,Sara,App issue,51,8.4,4,True
+2026-12-01,Instagram,Ali,Return/Refund,20,6.1,5,True
+2026-12-01,Instagram,Noor,Delivery,21,5.7,4,True
+2026-12-01,Email,Yousef,Return/Refund,66,6.0,4,False
+2026-12-01,X,Omar,Return/Refund,32,5.9,3,True
+2026-12-01,TikTok,Sara,Delivery,33,8.4,4,True
+2026-12-01,Instagram,Omar,Return/Refund,20,9.7,4,True
+2026-12-01,X,Yousef,Wrong item,36,10.2,4,True
+2026-12-01,Email,Yousef,Return/Refund,52,11.9,4,True
+2026-12-01,Instagram,Omar,Return/Refund,35,8.8,4,True
+2026-12-01,Instagram,Sara,Return/Refund,35,3.1,5,True
+2026-12-01,Instagram,Noor,Wrong item,2,7.1,5,True
+2026-12-01,Instagram,Sara,Delivery,25,11.3,2,True
+2026-12-01,TikTok,Yousef,App issue,64,9.8,4,False
+2026-12-01,X,Omar,Payment,22,8.5,3,True
+2026-12-01,Email,Ali,Payment,46,4.9,4,True
+2026-12-01,X,Yousef,Return/Refund,11,9.3,5,True
+2026-12-02,TikTok,Yousef,App issue,71,11.0,4,False
+2026-12-02,Instagram,Sara,App issue,32,7.5,4,True
+2026-12-02,TikTok,Noor,App issue,79,8.2,4,False
+2026-12-02,Email,Noor,Payment,44,8.1,5,True
+2026-12-02,X,Yousef,Delivery,22,9.6,4,True
+2026-12-02,Instagram,Lina,Delivery,39,10.0,4,True
+2026-12-02,Instagram,Sara,Return/Refund,25,5.4,4,True
+2026-12-02,Email,Noor,Delivery,41,7.2,4,True
+2026-12-02,Instagram,Yousef,Payment,46,6.7,4,True
+2026-12-02,Instagram,Lina,Return/Refund,10,10.4,5,True
+2026-12-02,Instagram,Omar,Delivery,22,10.2,4,True
+2026-12-02,Email,Sara,Delivery,46,5.4,3,True
+2026-12-02,Email,Sara,Payment,36,8.3,5,True
+2026-12-02,Email,Sara,Wrong item,27,6.2,3,True
+2026-12-02,Instagram,Noor,Delivery,3,11.7,5,True
+2026-12-02,Instagram,Ali,Delivery,7,8.7,5,True
+2026-12-02,TikTok,Yousef,Wrong item,53,5.0,3,True
+2026-12-02,Email,Ali,Delivery,29,8.0,5,True
+2026-12-02,Instagram,Ali,Delivery,33,9.3,3,True
+2026-12-02,Instagram,Lina,Return/Refund,30,7.1,4,True
+2026-12-02,X,Yousef,Payment,9,9.7,5,True
+2026-12-02,Email,Yousef,App issue,25,12.1,4,True
+2026-12-02,TikTok,Ali,Delivery,17,2.6,4,True
+2026-12-02,Email,Yousef,Payment,48,7.5,4,True
+2026-12-02,X,Lina,Delivery,43,7.1,3,True
+2026-12-02,Instagram,Noor,App issue,23,9.9,5,True
+2026-12-02,Instagram,Sara,Delivery,2,10.1,5,True
+2026-12-02,Instagram,Ali,Wrong item,19,10.7,4,True
+2026-12-02,X,Yousef,Delivery,40,4.1,4,True
+2026-12-02,Email,Yousef,Return/Refund,24,7.0,4,True
+2026-12-02,TikTok,Yousef,Return/Refund,52,7.5,4,True
+2026-12-02,Instagram,Yousef,Delivery,33,8.7,4,True
+2026-12-02,X,Sara,Return/Refund,12,8.6,4,True
+2026-12-02,Instagram,Ali,Return/Refund,32,6.7,4,True
+2026-12-02,Instagram,Lina,Delivery,26,9.3,4,True
+2026-12-02,X,Ali,Delivery,18,6.3,3,True
+2026-12-03,Instagram,Noor,Payment,17,9.3,5,True
+2026-12-03,Instagram,Yousef,Payment,20,10.9,5,True
+2026-12-03,Instagram,Ali,Delivery,30,5.8,5,True
+2026-12-03,Instagram,Noor,Delivery,2,6.9,5,True
+2026-12-03,Instagram,Yousef,Delivery,2,7.9,5,True
+2026-12-03,Instagram,Sara,Return/Refund,35,5.4,5,True
+2026-12-03,Instagram,Lina,Return/Refund,14,9.3,5,True
+2026-12-03,X,Sara,Wrong item,29,11.9,2,True
+2026-12-03,Instagram,Omar,Delivery,39,8.3,4,True
+2026-12-03,X,Yousef,Delivery,26,8.4,4,True
+2026-12-03,TikTok,Omar,Payment,43,9.5,3,True
+2026-12-03,TikTok,Lina,Return/Refund,72,4.5,3,False
+2026-12-03,Instagram,Ali,Payment,43,8.0,3,True
+2026-12-03,Instagram,Yousef,Delivery,28,7.5,5,True
+2026-12-03,TikTok,Noor,Delivery,41,2.0,4,True
+2026-12-03,Email,Yousef,App issue,41,3.8,4,True
+2026-12-03,X,Yousef,Delivery,23,7.4,5,True
+2026-12-03,TikTok,Ali,Return/Refund,49,10.8,4,True
+2026-12-03,X,Ali,Payment,35,5.0,4,True
+2026-12-03,Instagram,Yousef,Wrong item,25,7.6,5,True
+2026-12-03,Instagram,Sara,Delivery,14,13.5,3,True
+2026-12-03,Instagram,Omar,Payment,2,9.5,5,True
+2026-12-03,X,Lina,Payment,28,6.7,4,True
+2026-12-03,TikTok,Omar,Delivery,51,9.2,4,True
+2026-12-03,X,Omar,Delivery,50,9.2,4,True
+2026-12-03,Email,Sara,Delivery,22,6.8,4,True
+2026-12-03,X,Ali,Return/Refund,17,6.4,4,True
+2026-12-03,X,Yousef,Delivery,35,5.5,3,True
+2026-12-03,Instagram,Lina,Delivery,24,10.0,4,True
+2026-12-03,Instagram,Ali,Payment,30,6.4,4,True
+2026-12-03,Instagram,Ali,Wrong item,20,2.9,5,True
+2026-12-03,TikTok,Sara,Wrong item,63,3.8,4,False
+2026-12-03,TikTok,Noor,Delivery,79,13.8,3,False
+2026-12-03,Instagram,Yousef,Delivery,30,11.6,4,True
+2026-12-03,Instagram,Omar,Delivery,19,9.3,4,True
+2026-12-03,X,Noor,Delivery,3,5.1,5,True
+2026-12-03,X,Noor,Delivery,37,8.4,3,True
+2026-12-03,Instagram,Yousef,Return/Refund,36,10.4,5,True
+2026-12-03,TikTok,Sara,Delivery,45,7.3,4,True
+2026-12-03,Instagram,Yousef,Wrong item,47,8.7,4,True
+2026-12-03,Instagram,Noor,Payment,23,3.7,4,True
+2026-12-03,Instagram,Noor,App issue,32,9.7,3,True
+2026-12-03,Instagram,Noor,Delivery,13,9.4,5,True
+2026-12-03,Instagram,Lina,Delivery,19,5.0,4,True
+2026-12-03,Instagram,Lina,Return/Refund,35,10.3,5,True
+2026-12-03,TikTok,Noor,Delivery,59,9.0,4,True
+2026-12-03,X,Yousef,Delivery,36,7.5,3,True
+2026-12-03,Instagram,Yousef,Wrong item,41,5.0,5,True
+2026-12-04,Instagram,Noor,Delivery,7,7.4,5,True
+2026-12-04,Instagram,Yousef,Delivery,45,7.7,4,True
+2026-12-04,Instagram,Sara,Wrong item,12,4.4,4,True
+2026-12-04,Instagram,Noor,Payment,31,7.1,4,True
+2026-12-04,Instagram,Sara,Delivery,42,4.7,4,True
+2026-12-04,Instagram,Ali,App issue,11,13.9,4,True
+2026-12-04,Instagram,Noor,Wrong item,18,6.4,4,True
+2026-12-04,X,Lina,Payment,5,8.1,5,True
+2026-12-04,Instagram,Omar,Payment,16,8.9,3,True
+2026-12-04,Instagram,Sara,Payment,10,6.7,5,True
+2026-12-04,Email,Sara,Delivery,40,5.5,4,True
+2026-12-04,Instagram,Lina,App issue,9,11.1,4,True
+2026-12-04,Instagram,Sara,Delivery,2,3.7,5,True
+2026-12-04,TikTok,Noor,Wrong item,59,8.9,4,True
+2026-12-04,Instagram,Sara,App issue,15,5.5,5,True
+2026-12-04,Email,Yousef,Return/Refund,38,15.4,4,True
+2026-12-04,TikTok,Omar,Wrong item,63,8.8,2,False
+2026-12-04,Instagram,Lina,Delivery,26,6.8,4,True
+2026-12-04,X,Noor,Delivery,28,7.8,4,True
+2026-12-04,Email,Yousef,Delivery,66,7.1,3,False
+2026-12-04,TikTok,Lina,App issue,70,11.3,2,False
+2026-12-04,Instagram,Yousef,App issue,22,7.1,5,True
+2026-12-04,Instagram,Omar,Delivery,55,8.9,4,True
+2026-12-04,Email,Noor,Delivery,30,9.0,4,True
+2026-12-04,Instagram,Yousef,Return/Refund,11,5.0,4,True
+2026-12-04,TikTok,Yousef,Return/Refund,54,13.2,4,True
+2026-12-04,Instagram,Yousef,Delivery,4,13.0,5,True
+2026-12-04,Instagram,Lina,Wrong item,37,6.3,3,True
+2026-12-04,Email,Sara,Delivery,20,10.3,4,True
+2026-12-04,Instagram,Ali,Delivery,33,7.6,4,True
+2026-12-04,Instagram,Omar,Delivery,32,9.5,4,True
+2026-12-04,TikTok,Sara,Wrong item,68,9.3,2,False
+2026-12-04,Instagram,Lina,Delivery,9,4.8,4,True
+2026-12-04,Email,Lina,Delivery,42,14.8,4,True
+2026-12-04,Email,Lina,Wrong item,64,8.3,4,False
+2026-12-04,Email,Omar,Delivery,38,11.9,4,True
+2026-12-04,Instagram,Yousef,Return/Refund,17,7.0,3,True
+2026-12-04,Instagram,Noor,Delivery,52,6.4,3,True
+2026-12-04,X,Sara,Payment,2,6.2,4,True
+2026-12-04,Email,Yousef,Return/Refund,38,6.8,5,True
+2026-12-05,Instagram,Lina,Wrong item,2,7.4,4,True
+2026-12-05,Instagram,Noor,App issue,15,5.2,4,True
+2026-12-05,Instagram,Lina,Delivery,22,11.3,4,True
+2026-12-05,X,Omar,Delivery,32,8.3,4,True
+2026-12-05,X,Yousef,Payment,18,7.8,4,True
+2026-12-05,Email,Noor,Wrong item,42,8.0,5,True
+2026-12-05,X,Omar,Return/Refund,4,7.0,4,True
+2026-12-05,Instagram,Sara,Return/Refund,19,8.3,5,True
+2026-12-05,Email,Yousef,Payment,44,7.7,4,True
+2026-12-05,TikTok,Lina,Return/Refund,61,6.0,4,False
+2026-12-05,TikTok,Lina,Wrong item,36,3.2,3,True
+2026-12-05,X,Omar,Delivery,2,5.5,3,True
+2026-12-05,Instagram,Omar,Return/Refund,9,8.8,4,True
+2026-12-05,Email,Lina,App issue,41,7.4,4,True
+2026-12-05,Instagram,Noor,Wrong item,48,9.5,3,True
+2026-12-05,Email,Lina,Return/Refund,62,6.3,2,False
+2026-12-05,Instagram,Omar,Wrong item,13,6.6,5,True
+2026-12-05,Instagram,Noor,Payment,15,7.9,4,True
+2026-12-05,Instagram,Sara,Payment,2,10.3,3,True
+2026-12-05,Instagram,Lina,Delivery,35,7.1,4,True
+2026-12-05,TikTok,Lina,Delivery,68,5.1,3,False
+2026-12-05,Instagram,Noor,Return/Refund,30,10.4,4,True
+2026-12-05,X,Omar,App issue,9,6.3,5,True
+2026-12-05,Email,Yousef,Payment,44,9.6,3,True
+2026-12-05,Instagram,Lina,Delivery,35,6.0,5,True
+2026-12-05,Instagram,Noor,Delivery,24,2.5,4,True
+2026-12-05,X,Noor,App issue,31,7.0,4,True
+2026-12-05,X,Yousef,App issue,37,6.2,4,True
+2026-12-05,Email,Sara,App issue,47,6.6,4,True
+2026-12-05,Instagram,Yousef,Delivery,15,7.0,5,True
+2026-12-05,Instagram,Lina,Return/Refund,38,2.0,5,True
+2026-12-05,Email,Omar,Wrong item,35,8.0,4,True
+2026-12-05,TikTok,Yousef,Wrong item,58,5.8,3,True
+2026-12-05,X,Yousef,Delivery,27,7.7,3,True
+2026-12-05,TikTok,Lina,App issue,66,11.1,2,False
+2026-12-05,Instagram,Omar,Payment,36,6.4,3,True
+2026-12-05,TikTok,Omar,Delivery,53,9.4,5,True
+2026-12-05,TikTok,Noor,Wrong item,18,9.3,4,True
+2026-12-06,Instagram,Ali,App issue,20,7.9,5,True
+2026-12-06,X,Noor,Wrong item,30,5.8,4,True
+2026-12-06,Email,Omar,Wrong item,50,8.7,3,True
+2026-12-06,TikTok,Noor,Delivery,66,9.6,4,False
+2026-12-06,Email,Yousef,Return/Refund,20,8.0,4,True
+2026-12-06,Instagram,Lina,Return/Refund,39,11.6,3,True
+2026-12-06,Instagram,Lina,Delivery,11,7.4,4,True
+2026-12-06,Instagram,Yousef,Payment,35,9.8,4,True
+2026-12-06,Instagram,Lina,App issue,34,5.6,3,True
+2026-12-06,Instagram,Noor,Delivery,18,6.2,4,True
+2026-12-06,X,Yousef,Payment,44,7.5,2,True
+2026-12-06,Instagram,Sara,Return/Refund,2,8.7,4,True
+2026-12-06,X,Omar,Return/Refund,5,7.6,4,True
+2026-12-06,Email,Lina,Return/Refund,16,11.9,4,True
+2026-12-06,TikTok,Ali,Payment,26,7.2,4,True
+2026-12-06,X,Noor,Wrong item,20,9.3,5,True
+2026-12-06,X,Yousef,Delivery,10,9.8,5,True
+2026-12-06,X,Noor,App issue,48,9.5,2,True
+2026-12-06,X,Yousef,Return/Refund,2,9.1,5,True
+2026-12-06,X,Yousef,Delivery,34,9.6,5,True
+2026-12-06,Instagram,Sara,App issue,40,10.9,4,True
+2026-12-06,Email,Omar,Return/Refund,27,4.8,5,True
+2026-12-06,TikTok,Yousef,Delivery,54,10.9,3,True
+2026-12-06,X,Sara,Return/Refund,23,9.5,3,True
+2026-12-06,TikTok,Omar,Payment,46,8.1,2,True
+2026-12-06,Instagram,Omar,Delivery,36,10.1,4,True
+2026-12-06,TikTok,Noor,App issue,42,13.1,4,True
+2026-12-06,Email,Sara,App issue,24,10.8,4,True
+2026-12-06,Instagram,Yousef,Delivery,9,6.5,4,True
+2026-12-06,Instagram,Sara,Wrong item,31,3.4,3,True
+2026-12-06,X,Noor,Wrong item,39,9.1,3,True
+2026-12-06,X,Omar,Wrong item,35,7.6,5,True
+2026-12-06,TikTok,Omar,Delivery,55,4.7,3,True
+2026-12-06,Instagram,Yousef,Delivery,30,2.5,4,True
+2026-12-06,Instagram,Yousef,Wrong item,28,7.2,4,True
+2026-12-06,Email,Yousef,Delivery,37,10.3,2,True
+2026-12-06,TikTok,Ali,Delivery,35,5.0,4,True
+2026-12-06,Instagram,Noor,App issue,18,4.4,4,True
+2026-12-06,Email,Yousef,Payment,48,13.2,5,True
+2026-12-06,TikTok,Noor,App issue,43,10.4,3,True
+2026-12-06,Email,Omar,App issue,49,9.4,5,True
+2026-12-07,Instagram,Noor,Delivery,27,7.8,5,True
+2026-12-07,Instagram,Omar,Return/Refund,21,10.5,4,True
+2026-12-07,Instagram,Omar,Payment,21,8.2,4,True
+2026-12-07,Email,Yousef,Return/Refund,29,2.8,3,True
+2026-12-07,X,Ali,App issue,43,8.4,3,True
+2026-12-07,Email,Ali,Wrong item,51,9.8,4,True
+2026-12-07,Email,Yousef,Return/Refund,47,7.4,3,True
+2026-12-07,X,Noor,Wrong item,38,4.0,4,True
+2026-12-07,X,Sara,Wrong item,20,14.0,4,True
+2026-12-07,TikTok,Ali,Delivery,67,5.5,5,False
+2026-12-07,X,Yousef,Delivery,23,10.7,4,True
+2026-12-07,Instagram,Omar,Delivery,46,6.8,4,True
+2026-12-07,TikTok,Ali,Payment,66,8.0,3,False
+2026-12-07,TikTok,Lina,App issue,45,5.2,3,True
+2026-12-07,Instagram,Yousef,Payment,7,9.4,5,True
+2026-12-07,Instagram,Omar,Delivery,36,7.4,4,True
+2026-12-07,X,Sara,Return/Refund,6,10.0,3,True
+2026-12-07,Instagram,Lina,Return/Refund,2,7.5,5,True
+2026-12-07,Instagram,Ali,App issue,19,6.4,3,True
+2026-12-07,Email,Noor,Payment,41,10.3,4,True
+2026-12-07,Instagram,Sara,Wrong item,14,6.9,4,True
+2026-12-07,Email,Ali,App issue,46,10.0,3,True
+2026-12-07,TikTok,Sara,Delivery,31,10.6,3,True
+2026-12-07,Instagram,Yousef,Wrong item,4,8.0,4,True
+2026-12-07,TikTok,Sara,Return/Refund,31,8.0,3,True
+2026-12-07,X,Lina,Delivery,34,3.6,3,True
+2026-12-07,TikTok,Sara,Payment,63,5.5,4,False
+2026-12-07,Instagram,Yousef,Wrong item,10,6.6,4,True
+2026-12-07,Instagram,Yousef,Delivery,34,2.4,5,True
+2026-12-07,Email,Noor,Delivery,53,7.1,5,True
+2026-12-08,Email,Yousef,Delivery,17,5.4,4,True
+2026-12-08,Instagram,Omar,Return/Refund,23,10.6,3,True
+2026-12-08,Email,Omar,Payment,47,6.9,4,True
+2026-12-08,Email,Noor,Delivery,58,7.2,5,True
+2026-12-08,TikTok,Sara,App issue,76,9.3,3,False
+2026-12-08,Instagram,Lina,Wrong item,8,6.4,3,True
+2026-12-08,X,Omar,Delivery,19,6.8,3,True
+2026-12-08,X,Noor,Payment,14,4.5,4,True
+2026-12-08,X,Noor,Payment,20,6.8,4,True
+2026-12-08,Instagram,Lina,Return/Refund,2,7.5,5,True
+2026-12-08,Instagram,Sara,Delivery,22,8.1,3,True
+2026-12-08,X,Ali,Delivery,13,8.8,4,True
+2026-12-08,TikTok,Lina,Payment,48,10.9,2,True
+2026-12-08,TikTok,Omar,Delivery,55,8.2,4,True
+2026-12-08,Instagram,Omar,Wrong item,2,9.0,4,True
+2026-12-08,Email,Omar,Delivery,46,3.5,4,True
+2026-12-08,X,Noor,App issue,38,13.6,4,True
+2026-12-08,Instagram,Omar,Payment,7,9.6,5,True
+2026-12-08,Instagram,Ali,App issue,56,10.0,4,True
+2026-12-08,Email,Noor,Delivery,19,4.6,4,True
+2026-12-08,Instagram,Lina,Payment,16,7.2,4,True
+2026-12-08,Email,Lina,Return/Refund,36,7.4,5,True
+2026-12-08,Instagram,Ali,Delivery,8,9.7,5,True
+2026-12-08,Instagram,Yousef,Wrong item,26,7.0,4,True
+2026-12-08,Instagram,Noor,Wrong item,3,6.5,5,True
+2026-12-08,Instagram,Noor,Wrong item,20,11.4,5,True
+2026-12-08,X,Yousef,App issue,16,4.9,5,True
+2026-12-08,Instagram,Noor,App issue,28,9.0,5,True
+2026-12-08,Instagram,Yousef,Wrong item,20,11.0,4,True
+2026-12-08,TikTok,Omar,Payment,60,6.6,4,False
+2026-12-08,Instagram,Omar,Payment,37,11.6,4,True
+2026-12-08,TikTok,Lina,Delivery,42,9.4,3,True
+2026-12-08,Instagram,Yousef,Return/Refund,49,6.9,4,True
+2026-12-08,TikTok,Noor,Delivery,42,13.0,3,True
+2026-12-08,Instagram,Omar,Return/Refund,17,5.7,4,True
+2026-12-08,Instagram,Noor,Delivery,28,4.3,4,True
+2026-12-08,Email,Ali,Return/Refund,27,6.2,4,True
+2026-12-08,Instagram,Ali,Wrong item,2,10.3,5,True
+2026-12-09,Instagram,Lina,Delivery,11,6.1,5,True
+2026-12-09,Instagram,Sara,App issue,14,9.6,5,True
+2026-12-09,X,Noor,Return/Refund,23,7.2,3,True
+2026-12-09,TikTok,Ali,Payment,43,8.6,4,True
+2026-12-09,X,Sara,Delivery,32,10.4,4,True
+2026-12-09,Email,Noor,Delivery,34,4.1,3,True
+2026-12-09,Instagram,Noor,Payment,35,8.1,4,True
+2026-12-09,Email,Lina,Wrong item,45,4.6,4,True
+2026-12-09,Email,Sara,Wrong item,39,8.2,4,True
+2026-12-09,Instagram,Ali,Return/Refund,20,7.4,5,True
+2026-12-09,X,Sara,Return/Refund,3,6.4,5,True
+2026-12-09,X,Ali,Return/Refund,9,5.3,5,True
+2026-12-09,Instagram,Noor,Delivery,55,10.4,2,True
+2026-12-09,Instagram,Lina,Delivery,2,6.1,3,True
+2026-12-09,Email,Yousef,App issue,53,10.5,3,True
+2026-12-09,Email,Noor,Wrong item,32,8.8,4,True
+2026-12-09,X,Noor,Delivery,27,7.5,4,True
+2026-12-09,X,Lina,Delivery,31,5.2,4,True
+2026-12-09,Email,Omar,Payment,25,7.5,4,True
+2026-12-09,Instagram,Omar,Return/Refund,12,5.7,5,True
+2026-12-09,Instagram,Ali,Wrong item,21,7.9,4,True
+2026-12-09,TikTok,Ali,App issue,52,7.4,4,True
+2026-12-09,X,Ali,Return/Refund,39,11.1,4,True
+2026-12-09,Email,Yousef,Delivery,66,8.9,3,False
+2026-12-09,Instagram,Ali,Delivery,11,5.4,5,True
+2026-12-09,Instagram,Omar,Payment,3,11.3,5,True
+2026-12-09,X,Omar,Payment,17,14.8,4,True
+2026-12-09,Email,Noor,Delivery,25,10.5,4,True
+2026-12-09,TikTok,Noor,Return/Refund,47,10.0,4,True
+2026-12-09,Email,Lina,Wrong item,44,6.0,4,True
+2026-12-09,Instagram,Omar,Wrong item,37,14.0,4,True
+2026-12-09,Email,Lina,Delivery,46,6.2,4,True
+2026-12-09,Instagram,Ali,Wrong item,18,10.2,5,True
+2026-12-09,Instagram,Ali,Delivery,16,10.1,4,True
+2026-12-09,Instagram,Lina,App issue,28,8.3,4,True
+2026-12-10,Email,Lina,Return/Refund,17,8.9,5,True
+2026-12-10,Instagram,Noor,Return/Refund,41,12.0,5,True
+2026-12-10,Instagram,Yousef,Wrong item,14,9.6,4,True
+2026-12-10,Instagram,Ali,Return/Refund,19,9.6,4,True
+2026-12-10,Email,Sara,App issue,40,7.6,4,True
+2026-12-10,Instagram,Sara,Wrong item,34,8.9,4,True
+2026-12-10,TikTok,Ali,Wrong item,77,7.6,3,False
+2026-12-10,X,Lina,App issue,36,8.1,3,True
+2026-12-10,Instagram,Lina,Return/Refund,24,9.8,5,True
+2026-12-10,TikTok,Lina,Payment,65,5.5,2,False
+2026-12-10,Instagram,Sara,Delivery,5,6.1,5,True
+2026-12-10,Instagram,Yousef,Return/Refund,19,5.8,3,True
+2026-12-10,Instagram,Omar,Delivery,28,9.0,4,True
+2026-12-10,X,Yousef,Wrong item,17,10.0,4,True
+2026-12-10,Email,Noor,Return/Refund,46,6.9,5,True
+2026-12-10,X,Ali,Delivery,32,9.6,4,True
+2026-12-10,Instagram,Omar,Wrong item,44,7.6,4,True
+2026-12-10,Instagram,Lina,App issue,28,3.7,4,True
+2026-12-10,Instagram,Ali,Payment,13,6.0,3,True
+2026-12-10,X,Noor,Wrong item,36,4.7,3,True
+2026-12-10,Instagram,Ali,Return/Refund,42,5.4,4,True
+2026-12-10,Email,Ali,Return/Refund,25,7.5,4,True
+2026-12-10,Instagram,Sara,Payment,21,2.2,4,True
+2026-12-10,Instagram,Yousef,Delivery,21,8.6,4,True
+2026-12-10,TikTok,Yousef,App issue,41,5.2,4,True
+2026-12-10,Email,Noor,App issue,33,9.9,5,True
+2026-12-10,X,Yousef,Payment,18,6.9,4,True
+2026-12-10,TikTok,Ali,Delivery,59,8.1,3,True
+2026-12-10,TikTok,Omar,Wrong item,55,6.5,4,True
+2026-12-10,TikTok,Ali,Delivery,83,7.3,2,False
+2026-12-10,Instagram,Lina,Delivery,5,5.3,4,True
+2026-12-10,X,Noor,Wrong item,36,13.2,4,True
+2026-12-10,Instagram,Sara,Wrong item,10,8.4,4,True
+2026-12-10,Email,Ali,App issue,44,7.7,3,True
+2026-12-10,Instagram,Omar,Delivery,17,7.1,4,True
+2026-12-10,Instagram,Yousef,Return/Refund,43,9.5,4,True
+2026-12-10,X,Omar,Return/Refund,23,11.9,4,True
+2026-12-10,Email,Omar,App issue,66,6.4,3,False
+2026-12-10,Instagram,Yousef,App issue,18,8.0,4,True
+2026-12-10,Email,Yousef,Wrong item,22,9.8,5,True
+2026-12-10,Instagram,Lina,Delivery,38,9.6,5,True
+2026-12-10,Email,Lina,Wrong item,33,5.9,4,True
+2026-12-10,Instagram,Omar,Wrong item,37,9.6,4,True
+2026-12-10,Instagram,Omar,App issue,29,9.1,4,True
+2026-12-10,Instagram,Omar,Delivery,23,12.8,5,True
+2026-12-10,Instagram,Ali,Wrong item,29,5.2,5,True
+2026-12-10,X,Yousef,Delivery,25,9.1,3,True
+2026-12-10,Instagram,Lina,Wrong item,23,7.3,4,True
+2026-12-10,Instagram,Yousef,Delivery,17,10.8,4,True
+2026-12-10,Instagram,Ali,Payment,16,7.9,5,True
+2026-12-10,Instagram,Noor,Payment,22,8.4,5,True
+2026-12-10,Email,Noor,Wrong item,53,7.6,4,True
+2026-12-10,Email,Ali,Delivery,11,9.6,5,True
+2026-12-10,Instagram,Lina,Payment,4,14.7,4,True
+2026-12-10,Email,Ali,Delivery,36,8.9,4,True
+2026-12-10,Instagram,Omar,App issue,17,11.0,4,True
+2026-12-11,Instagram,Sara,Delivery,27,9.8,4,True
+2026-12-11,Instagram,Noor,Wrong item,20,10.3,4,True
+2026-12-11,Instagram,Lina,Delivery,2,8.0,4,True
+2026-12-11,Instagram,Lina,Wrong item,22,12.1,4,True
+2026-12-11,Instagram,Sara,Delivery,46,8.3,3,True
+2026-12-11,X,Sara,Delivery,34,11.5,4,True
+2026-12-11,TikTok,Sara,App issue,38,12.2,4,True
+2026-12-11,TikTok,Yousef,Delivery,68,3.9,3,False
+2026-12-11,Email,Omar,Delivery,33,6.8,4,True
+2026-12-11,X,Lina,Payment,36,6.4,3,True
+2026-12-11,X,Yousef,Delivery,30,4.2,4,True
+2026-12-11,X,Ali,Payment,42,11.7,5,True
+2026-12-11,Email,Ali,Delivery,30,7.7,5,True
+2026-12-11,Instagram,Sara,Delivery,41,6.1,4,True
+2026-12-11,Instagram,Lina,Wrong item,37,10.3,4,True
+2026-12-11,Instagram,Ali,App issue,31,10.4,5,True
+2026-12-11,Email,Noor,Wrong item,32,7.7,4,True
+2026-12-11,Instagram,Lina,Delivery,27,7.8,5,True
+2026-12-11,Email,Noor,Return/Refund,51,9.5,5,True
+2026-12-11,Instagram,Yousef,Payment,21,8.9,4,True
+2026-12-11,Instagram,Ali,App issue,21,8.4,4,True
+2026-12-11,TikTok,Omar,Return/Refund,57,9.8,5,True
+2026-12-11,Instagram,Ali,Delivery,36,7.7,3,True
+2026-12-11,Email,Yousef,Delivery,32,5.7,4,True
+2026-12-11,Email,Ali,App issue,26,6.4,4,True
+2026-12-11,TikTok,Lina,Return/Refund,47,10.9,4,True
+2026-12-11,Instagram,Yousef,Delivery,15,9.0,4,True
+2026-12-11,Email,Lina,Wrong item,14,3.7,5,True
+2026-12-11,X,Yousef,Delivery,34,6.1,4,True
+2026-12-11,Instagram,Sara,Delivery,27,9.2,4,True
+2026-12-11,Instagram,Yousef,Wrong item,22,9.9,5,True
+2026-12-11,Email,Ali,Delivery,72,7.0,2,False
+2026-12-11,Email,Ali,App issue,9,5.8,5,True
+2026-12-11,Instagram,Omar,Payment,17,9.1,4,True
+2026-12-11,Instagram,Yousef,App issue,14,9.3,4,True
+2026-12-11,Instagram,Ali,Payment,7,9.1,5,True
+2026-12-11,TikTok,Noor,App issue,41,7.5,5,True
+2026-12-11,X,Sara,Delivery,38,10.3,4,True
+2026-12-11,Instagram,Noor,Delivery,10,9.0,4,True
+2026-12-11,Instagram,Lina,Delivery,30,4.4,3,True
+2026-12-11,TikTok,Lina,Payment,86,9.6,4,False
+2026-12-11,TikTok,Noor,Return/Refund,60,8.2,2,True
+2026-12-11,Email,Yousef,Wrong item,44,12.5,3,True
+2026-12-12,Instagram,Yousef,Delivery,16,4.6,5,True
+2026-12-12,X,Noor,Return/Refund,36,7.7,3,True
+2026-12-12,Email,Ali,Wrong item,29,6.8,5,True
+2026-12-12,X,Yousef,Delivery,7,6.2,4,True
+2026-12-12,Email,Omar,Wrong item,35,7.2,3,True
+2026-12-12,X,Sara,Return/Refund,24,7.8,4,True
+2026-12-12,Email,Sara,Delivery,43,10.7,4,True
+2026-12-12,Email,Yousef,Wrong item,29,6.4,4,True
+2026-12-12,Email,Sara,Wrong item,26,8.6,4,True
+2026-12-12,Instagram,Ali,Wrong item,19,8.1,5,True
+2026-12-12,Email,Lina,Delivery,28,11.4,4,True
+2026-12-12,Instagram,Noor,Payment,7,9.4,5,True
+2026-12-12,Email,Ali,Delivery,30,5.1,4,True
+2026-12-12,Instagram,Noor,Delivery,37,7.6,5,True
+2026-12-12,TikTok,Lina,Wrong item,55,7.8,3,True
+2026-12-12,Instagram,Omar,Payment,13,6.2,4,True
+2026-12-12,Instagram,Sara,Payment,19,9.7,5,True
+2026-12-12,Email,Lina,Return/Refund,39,10.3,4,True
+2026-12-12,X,Noor,Wrong item,29,4.8,4,True
+2026-12-12,Instagram,Omar,Payment,41,7.5,4,True
+2026-12-12,Instagram,Yousef,Wrong item,28,10.9,4,True
+2026-12-12,Email,Ali,Delivery,36,7.5,4,True
+2026-12-12,Instagram,Noor,App issue,3,6.2,5,True
+2026-12-12,Email,Sara,Wrong item,40,8.7,3,True
+2026-12-12,Instagram,Ali,Wrong item,29,4.8,5,True
+2026-12-12,Instagram,Ali,Payment,19,9.5,3,True
+2026-12-12,Instagram,Omar,App issue,31,9.7,4,True
+2026-12-12,Email,Lina,Payment,40,7.0,4,True
+2026-12-12,Instagram,Noor,Return/Refund,14,8.4,4,True
+2026-12-12,Instagram,Lina,Return/Refund,17,9.9,5,True
+2026-12-12,Instagram,Omar,Return/Refund,16,7.7,4,True
+2026-12-12,Email,Yousef,Payment,31,2.0,4,True
+2026-12-12,Instagram,Noor,Delivery,12,6.0,3,True
+2026-12-12,Email,Ali,Payment,17,7.5,5,True
+2026-12-12,Instagram,Sara,App issue,40,6.9,4,True
+2026-12-12,X,Omar,Return/Refund,8,13.6,3,True
+2026-12-13,X,Ali,Return/Refund,36,11.3,3,True
+2026-12-13,TikTok,Sara,Delivery,91,9.8,3,False
+2026-12-13,Instagram,Ali,Return/Refund,52,6.3,3,True
+2026-12-13,TikTok,Omar,App issue,51,9.6,4,True
+2026-12-13,Email,Noor,App issue,18,8.1,4,True
+2026-12-13,TikTok,Sara,Delivery,35,4.0,4,True
+2026-12-13,TikTok,Yousef,Return/Refund,57,7.6,2,True
+2026-12-13,TikTok,Sara,Wrong item,69,8.4,3,False
+2026-12-13,Email,Yousef,Return/Refund,50,11.1,2,True
+2026-12-13,Email,Ali,Payment,47,5.5,3,True
+2026-12-13,Email,Yousef,Wrong item,16,16.4,5,True
+2026-12-13,Email,Yousef,App issue,39,8.0,3,True
+2026-12-13,X,Omar,Wrong item,32,7.4,4,True
+2026-12-13,Instagram,Sara,Return/Refund,7,7.8,5,True
+2026-12-13,Instagram,Noor,Wrong item,13,5.0,4,True
+2026-12-13,Instagram,Noor,Wrong item,42,8.5,4,True
+2026-12-13,Instagram,Omar,Payment,33,8.4,3,True
+2026-12-13,TikTok,Yousef,Payment,45,4.3,4,True
+2026-12-13,Instagram,Sara,App issue,2,11.3,5,True
+2026-12-13,Instagram,Noor,Delivery,2,8.9,5,True
+2026-12-13,Email,Ali,Wrong item,47,5.1,3,True
+2026-12-13,TikTok,Lina,Delivery,34,3.2,3,True
+2026-12-13,Instagram,Noor,Return/Refund,38,9.7,4,True
+2026-12-13,Instagram,Omar,Wrong item,19,3.4,5,True
+2026-12-13,Instagram,Omar,App issue,21,2.5,5,True
+2026-12-13,Instagram,Noor,Delivery,40,10.0,4,True
+2026-12-13,Email,Ali,Payment,42,9.3,2,True
+2026-12-13,Instagram,Omar,Return/Refund,31,6.3,4,True
+2026-12-13,X,Yousef,App issue,21,9.3,3,True
+2026-12-13,Instagram,Sara,App issue,40,13.7,5,True
+2026-12-13,X,Ali,App issue,28,8.0,3,True
+2026-12-13,Instagram,Ali,Delivery,34,10.4,4,True
+2026-12-13,Email,Ali,Return/Refund,45,5.8,4,True
+2026-12-13,Email,Omar,Wrong item,38,7.9,4,True
+2026-12-14,Instagram,Yousef,Delivery,2,12.5,5,True
+2026-12-14,Email,Ali,Payment,63,4.5,3,False
+2026-12-14,Instagram,Ali,Wrong item,2,12.9,5,True
+2026-12-14,X,Lina,Return/Refund,51,9.9,3,True
+2026-12-14,TikTok,Yousef,Delivery,25,6.9,4,True
+2026-12-14,Instagram,Noor,Delivery,14,8.2,5,True
+2026-12-14,Instagram,Noor,Delivery,29,4.5,4,True
+2026-12-14,Email,Sara,Wrong item,39,4.7,4,True
+2026-12-14,Email,Yousef,App issue,38,11.2,5,True
+2026-12-14,Email,Omar,Delivery,38,7.8,4,True
+2026-12-14,Email,Noor,App issue,41,9.7,4,True
+2026-12-14,Instagram,Noor,App issue,2,13.5,5,True
+2026-12-14,Email,Ali,App issue,66,7.5,4,False
+2026-12-14,Instagram,Lina,Wrong item,36,8.2,5,True
+2026-12-14,Email,Sara,Return/Refund,36,7.0,4,True
+2026-12-14,Email,Lina,App issue,41,4.9,3,True
+2026-12-14,Instagram,Lina,App issue,13,13.0,3,True
+2026-12-14,TikTok,Yousef,Wrong item,42,7.3,3,True
+2026-12-14,Instagram,Noor,Delivery,18,9.9,5,True
+2026-12-14,X,Lina,Return/Refund,40,4.9,2,True
+2026-12-14,Instagram,Sara,Wrong item,18,2.3,4,True
+2026-12-14,TikTok,Sara,App issue,58,10.1,3,True
+2026-12-14,Instagram,Ali,Wrong item,28,6.6,3,True
+2026-12-14,Instagram,Sara,Return/Refund,15,4.2,5,True
+2026-12-14,Instagram,Lina,Return/Refund,41,7.9,4,True
+2026-12-14,TikTok,Sara,Wrong item,46,6.7,4,True
+2026-12-14,X,Omar,Return/Refund,23,7.2,4,True
+2026-12-14,Email,Noor,App issue,63,4.3,3,False
+2026-12-14,Instagram,Noor,Delivery,7,8.4,4,True
+2026-12-14,X,Omar,Delivery,21,10.0,5,True
+2026-12-14,TikTok,Ali,Wrong item,66,9.8,4,False
+2026-12-14,Instagram,Sara,Return/Refund,23,9.9,4,True
+2026-12-14,Instagram,Ali,Payment,4,8.3,4,True
+2026-12-14,Email,Sara,App issue,26,9.9,3,True
+2026-12-14,X,Sara,Payment,19,6.2,4,True
+2026-12-14,Email,Omar,Wrong item,38,6.1,4,True
+2026-12-14,Instagram,Yousef,App issue,59,6.9,3,True
+2026-12-14,Email,Ali,App issue,49,8.9,4,True
+2026-12-14,Email,Noor,Delivery,41,9.8,5,True
+2026-12-14,Email,Yousef,Return/Refund,31,7.9,3,True
+2026-12-14,Instagram,Yousef,Delivery,33,7.1,4,True
+2026-12-14,Instagram,Ali,Delivery,26,7.8,3,True
+2026-12-15,X,Lina,App issue,33,8.0,3,True
+2026-12-15,Instagram,Sara,Return/Refund,20,7.4,5,True
+2026-12-15,Instagram,Noor,Return/Refund,21,7.0,4,True
+2026-12-15,TikTok,Lina,Delivery,45,9.0,4,True
+2026-12-15,TikTok,Yousef,Wrong item,58,7.2,3,True
+2026-12-15,X,Yousef,Return/Refund,46,6.9,3,True
+2026-12-15,Instagram,Sara,Delivery,2,8.6,4,True
+2026-12-15,Instagram,Noor,App issue,36,8.2,5,True
+2026-12-15,X,Sara,App issue,22,8.9,5,True
+2026-12-15,Instagram,Sara,Return/Refund,26,4.8,4,True
+2026-12-15,TikTok,Lina,App issue,58,11.6,3,True
+2026-12-15,Instagram,Ali,Delivery,19,7.0,5,True
+2026-12-15,Instagram,Ali,Wrong item,10,8.2,5,True
+2026-12-15,X,Sara,Delivery,54,6.0,3,True
+2026-12-15,Email,Lina,Wrong item,51,4.6,4,True
+2026-12-15,TikTok,Noor,Delivery,67,5.2,3,False
+2026-12-15,Email,Yousef,Delivery,27,5.8,4,True
+2026-12-15,Instagram,Omar,Delivery,9,4.9,3,True
+2026-12-15,X,Sara,Return/Refund,20,11.8,5,True
+2026-12-15,Email,Sara,Delivery,19,6.8,4,True
+2026-12-15,Email,Sara,Wrong item,38,5.1,4,True
+2026-12-15,Instagram,Ali,Delivery,11,11.3,3,True
+2026-12-15,X,Yousef,Payment,10,9.0,4,True
+2026-12-15,Instagram,Sara,Wrong item,51,5.6,4,True
+2026-12-15,Instagram,Yousef,Payment,27,12.5,4,True
+2026-12-15,Instagram,Lina,Return/Refund,30,5.4,2,True
+2026-12-15,Email,Yousef,Delivery,27,12.1,4,True
+2026-12-15,TikTok,Ali,Return/Refund,51,5.9,2,True
+2026-12-15,X,Ali,Delivery,28,4.8,4,True
+2026-12-15,Instagram,Noor,Delivery,28,6.0,5,True
+2026-12-15,Email,Omar,Wrong item,34,5.1,5,True
+2026-12-15,Email,Ali,Payment,43,5.7,4,True
+2026-12-15,Instagram,Noor,Delivery,34,11.0,4,True
+2026-12-16,X,Ali,Delivery,39,2.0,3,True
+2026-12-16,Email,Lina,App issue,52,4.0,3,True
+2026-12-16,Instagram,Omar,App issue,30,8.2,5,True
+2026-12-16,Email,Noor,Wrong item,39,11.3,5,True
+2026-12-16,Instagram,Noor,Delivery,24,8.3,5,True
+2026-12-16,Instagram,Lina,Wrong item,23,11.1,4,True
+2026-12-16,X,Lina,App issue,28,6.4,3,True
+2026-12-16,Email,Sara,Delivery,33,7.0,4,True
+2026-12-16,X,Sara,Delivery,23,6.3,4,True
+2026-12-16,Instagram,Sara,Wrong item,4,7.1,5,True
+2026-12-16,X,Ali,Wrong item,24,6.7,5,True
+2026-12-16,Instagram,Lina,App issue,30,8.4,4,True
+2026-12-16,Instagram,Yousef,Delivery,29,8.2,3,True
+2026-12-16,X,Noor,Delivery,16,7.2,5,True
+2026-12-16,Instagram,Sara,App issue,3,9.8,5,True
+2026-12-16,Email,Omar,App issue,15,14.1,5,True
+2026-12-16,Instagram,Noor,Delivery,34,13.1,4,True
+2026-12-16,Email,Noor,Delivery,42,6.1,4,True
+2026-12-16,Instagram,Sara,Delivery,37,10.5,2,True
+2026-12-16,Instagram,Omar,App issue,29,9.4,4,True
+2026-12-16,X,Ali,Delivery,24,8.5,3,True
+2026-12-16,Instagram,Omar,Delivery,24,5.2,4,True
+2026-12-16,Instagram,Noor,App issue,13,5.6,5,True
+2026-12-16,Email,Omar,Return/Refund,31,9.3,4,True
+2026-12-16,Instagram,Yousef,Wrong item,2,10.0,4,True
+2026-12-16,Email,Ali,Payment,26,9.8,5,True
+2026-12-16,Email,Sara,Wrong item,11,4.5,5,True
+2026-12-16,Instagram,Lina,Delivery,43,6.5,5,True
+2026-12-16,Email,Lina,Wrong item,45,8.7,2,True
+2026-12-16,Instagram,Omar,Wrong item,7,5.7,5,True
+2026-12-16,X,Sara,App issue,30,7.2,3,True
+2026-12-16,Instagram,Sara,Return/Refund,19,7.3,5,True
+2026-12-16,Email,Lina,Payment,41,8.8,3,True
+2026-12-16,Email,Yousef,Wrong item,48,5.7,4,True
+2026-12-16,TikTok,Yousef,Return/Refund,66,7.0,3,False
+2026-12-16,Instagram,Lina,Return/Refund,33,5.8,4,True
+2026-12-16,Email,Sara,Payment,54,6.4,3,True
+2026-12-16,Instagram,Sara,Wrong item,28,6.3,4,True
+2026-12-16,Instagram,Omar,Delivery,2,8.5,5,True
+2026-12-16,Email,Lina,Delivery,50,6.6,4,True
+2026-12-16,Instagram,Noor,Return/Refund,50,8.3,4,True
+2026-12-16,X,Omar,Delivery,20,7.6,4,True
+2026-12-16,Instagram,Ali,Payment,33,4.3,5,True
+2026-12-16,Email,Lina,Delivery,18,5.5,4,True
+2026-12-16,Instagram,Sara,Delivery,28,8.7,4,True
+2026-12-16,Instagram,Sara,Return/Refund,2,6.0,3,True
+2026-12-16,Instagram,Omar,Wrong item,34,8.9,4,True
+2026-12-17,Email,Omar,App issue,27,6.4,3,True
+2026-12-17,X,Yousef,Wrong item,25,9.1,4,True
+2026-12-17,X,Lina,Delivery,14,11.3,5,True
+2026-12-17,Instagram,Noor,Wrong item,5,8.3,4,True
+2026-12-17,X,Sara,App issue,15,10.6,5,True
+2026-12-17,X,Lina,Delivery,7,10.2,4,True
+2026-12-17,Instagram,Noor,App issue,42,5.2,3,True
+2026-12-17,Instagram,Omar,Payment,9,11.8,5,True
+2026-12-17,Email,Sara,Delivery,27,9.5,4,True
+2026-12-17,TikTok,Omar,Delivery,51,12.9,3,True
+2026-12-17,X,Sara,Return/Refund,38,9.9,3,True
+2026-12-17,Instagram,Omar,Delivery,39,3.3,4,True
+2026-12-17,Email,Omar,Delivery,64,9.0,4,False
+2026-12-17,Instagram,Ali,Delivery,26,10.5,4,True
+2026-12-17,X,Noor,Return/Refund,26,6.7,4,True
+2026-12-17,Email,Sara,Payment,19,11.7,5,True
+2026-12-17,Instagram,Omar,Wrong item,27,2.0,4,True
+2026-12-17,Email,Noor,Delivery,42,5.8,4,True
+2026-12-17,Email,Yousef,Payment,47,7.5,5,True
+2026-12-17,Instagram,Omar,Delivery,40,8.6,4,True
+2026-12-17,Instagram,Yousef,Wrong item,20,9.7,4,True
+2026-12-17,Instagram,Noor,Return/Refund,26,13.0,5,True
+2026-12-17,Email,Yousef,Return/Refund,18,8.8,4,True
+2026-12-17,Email,Noor,Delivery,18,10.9,5,True
+2026-12-17,X,Lina,Delivery,19,9.9,5,True
+2026-12-17,X,Omar,App issue,43,8.8,3,True
+2026-12-17,Email,Lina,Return/Refund,40,6.6,3,True
+2026-12-17,X,Sara,Return/Refund,19,9.2,4,True
+2026-12-17,X,Lina,Wrong item,6,7.5,3,True
+2026-12-17,Instagram,Sara,Return/Refund,17,4.7,5,True
+2026-12-17,TikTok,Ali,App issue,58,5.5,3,True
+2026-12-17,X,Ali,Delivery,33,8.2,4,True
+2026-12-17,Instagram,Sara,Payment,25,4.1,4,True
+2026-12-17,Email,Noor,Payment,29,8.5,4,True
+2026-12-17,X,Ali,Delivery,53,8.9,2,True
+2026-12-17,Instagram,Omar,App issue,21,3.8,5,True
+2026-12-17,TikTok,Yousef,Delivery,60,10.6,4,True
+2026-12-17,Email,Sara,Wrong item,30,9.9,3,True
+2026-12-17,TikTok,Ali,Delivery,62,4.1,5,False
+2026-12-17,Instagram,Omar,Delivery,20,11.3,4,True
+2026-12-17,X,Ali,Delivery,33,3.5,4,True
+2026-12-18,Instagram,Yousef,Delivery,7,9.7,5,True
+2026-12-18,Instagram,Noor,Payment,23,7.4,4,True
+2026-12-18,Instagram,Ali,Payment,38,5.9,4,True
+2026-12-18,Instagram,Lina,Return/Refund,13,9.3,4,True
+2026-12-18,X,Lina,Delivery,27,5.2,4,True
+2026-12-18,TikTok,Ali,Delivery,31,8.2,3,True
+2026-12-18,Email,Ali,Delivery,40,6.0,2,True
+2026-12-18,X,Omar,Wrong item,22,6.7,4,True
+2026-12-18,Email,Ali,Return/Refund,44,6.8,4,True
+2026-12-18,Email,Lina,Delivery,64,7.2,3,False
+2026-12-18,Instagram,Lina,Delivery,32,3.7,4,True
+2026-12-18,Instagram,Noor,Delivery,26,7.8,4,True
+2026-12-18,X,Lina,Return/Refund,24,6.2,5,True
+2026-12-18,X,Omar,Payment,39,5.8,4,True
+2026-12-18,Email,Sara,Return/Refund,3,5.6,3,True
+2026-12-18,Instagram,Sara,App issue,14,6.8,4,True
+2026-12-18,Instagram,Noor,Delivery,46,10.3,4,True
+2026-12-18,TikTok,Omar,Delivery,39,6.8,5,True
+2026-12-18,Email,Omar,Delivery,49,9.7,3,True
+2026-12-18,TikTok,Omar,Delivery,60,9.2,3,True
+2026-12-18,Instagram,Omar,Delivery,12,10.9,4,True
+2026-12-18,TikTok,Omar,Delivery,46,9.1,4,True
+2026-12-18,Email,Noor,Delivery,28,6.7,4,True
+2026-12-18,X,Ali,Return/Refund,15,8.5,3,True
+2026-12-18,Instagram,Sara,Return/Refund,14,6.0,5,True
+2026-12-18,Email,Lina,Payment,29,7.4,5,True
+2026-12-18,Instagram,Yousef,Delivery,7,6.3,4,True
+2026-12-18,TikTok,Ali,Payment,60,4.8,3,True
+2026-12-18,Instagram,Yousef,App issue,19,5.8,4,True
+2026-12-18,TikTok,Lina,Delivery,59,7.2,2,True
+2026-12-18,Email,Lina,App issue,53,7.6,4,True
+2026-12-18,Email,Sara,Return/Refund,33,11.9,4,True
+2026-12-18,Instagram,Ali,Delivery,5,10.3,5,True
+2026-12-18,Instagram,Ali,Delivery,18,10.5,5,True
+2026-12-18,TikTok,Sara,Wrong item,56,6.8,4,True
+2026-12-18,X,Omar,Wrong item,19,10.0,5,True
+2026-12-18,Email,Noor,Delivery,45,5.1,3,True
+2026-12-18,Email,Sara,Wrong item,24,6.2,5,True
+2026-12-18,X,Omar,Wrong item,38,5.6,3,True
+2026-12-18,Instagram,Ali,Wrong item,2,8.3,4,True
+2026-12-18,Instagram,Noor,Delivery,48,7.5,4,True
+2026-12-18,Instagram,Sara,Delivery,10,9.7,5,True
+2026-12-18,Instagram,Ali,Payment,21,8.6,5,True
+2026-12-18,X,Lina,Payment,34,5.5,4,True
+2026-12-18,TikTok,Ali,Delivery,54,12.9,3,True
+2026-12-18,Instagram,Omar,Return/Refund,3,7.6,5,True
