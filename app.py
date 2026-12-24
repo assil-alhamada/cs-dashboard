@@ -78,7 +78,7 @@ c1.metric("Tickets", f"{len(data):,}")
 rated = data["Satisfied"].notna()
 c2.metric("CSAT", f"{data['Satisfied'].mean():.0%}" if rated.any() else "No ratings")
 c3.metric("Tickets rated", f"{rated.mean():.0%}")
-c4.metric("Avg handle time", f"{data['Handle_min'].mean():.1f} min")
+c4.metric("AHT (min)", f"{data['Handle_min'].mean():.1f}", help="Average handle time")
 c5.metric("Within SLA", f"{data['In_SLA'].mean():.0%}")
 
 by_channel = data.groupby("Channel", as_index=False).agg(
