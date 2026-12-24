@@ -17,12 +17,14 @@ def load(file):
     if missing:
         raise ValueError("Missing columns: " + ", ".join(missing))
     df["Date"] = pd.to_datetime(df["Date"], format="ISO8601", errors="coerce")
+    # A blank CSAT means the customer did not rate, so the ticket still counts.
+    unrated = df["CSAT"].isna() | (df["CSAT"].astype(str).str.strip() == "")
     for c in ["Reply_min", "Handle_min", "CSAT"]:
         df[c] = pd.to_numeric(df[c], errors="coerce")
-    clean = df.dropna(subset=REQUIRED)
-    clean = clean[clean["CSAT"].between(1, 5)].copy()
+    valid = df[[c for c in REQUIRED if c != "CSAT"]].notna().all(axis=1)
+    clean = df[valid & (unrated | df["CSAT"].between(1, 5))].copy()
     if clean.empty:
-        raise ValueError("No valid rows found. Dates must look like 2026-12-31 and CSAT must be 1 to 5.")
+        raise ValueError("No valid rows found. Dates must look like 2026-12-31 and CSAT must be 1 to 5 or blank.")
     return clean, len(df) - len(clean)
 
 
@@ -63,26 +65,30 @@ data = df[
     & (df["Date"].dt.date >= dates[0])
     & (df["Date"].dt.date <= dates[1])
 ].copy()
-data["Satisfied"] = data["CSAT"] >= 4
+# Unrated tickets stay empty here, so CSAT averages ignore them.
+data["Satisfied"] = (data["CSAT"] >= 4).astype(float).where(data["CSAT"].notna())
 data["In_SLA"] = data["Reply_min"] <= sla
 
 if data.empty:
     st.warning("No tickets match these filters.")
     st.stop()
 
-c1, c2, c3, c4 = st.columns(4)
+c1, c2, c3, c4, c5 = st.columns(5)
 c1.metric("Tickets", f"{len(data):,}")
-c2.metric("CSAT", f"{data['Satisfied'].mean():.0%}")
-c3.metric("Avg handle time", f"{data['Handle_min'].mean():.1f} min")
-c4.metric("Within SLA", f"{data['In_SLA'].mean():.0%}")
+rated = data["Satisfied"].notna()
+c2.metric("CSAT", f"{data['Satisfied'].mean():.0%}" if rated.any() else "No ratings")
+c3.metric("Tickets rated", f"{rated.mean():.0%}")
+c4.metric("Avg handle time", f"{data['Handle_min'].mean():.1f} min")
+c5.metric("Within SLA", f"{data['In_SLA'].mean():.0%}")
 
 by_channel = data.groupby("Channel", as_index=False).agg(
     Tickets=("Channel", "size"),
+    Rated=("Satisfied", "count"),
     CSAT=("Satisfied", "mean"),
     Reply=("Reply_min", "mean"),
     SLA=("In_SLA", "mean"),
 )
-enough = by_channel[by_channel["Tickets"] >= 30]
+enough = by_channel[by_channel["Rated"] >= 30]
 if len(enough) > 1:
     low = enough.loc[enough["CSAT"].idxmin()]
     st.info(
@@ -119,8 +125,9 @@ st.altair_chart(alt.Chart(why).mark_bar().encode(
 st.subheader("Agents")
 table = data.groupby("Agent").agg(
     Tickets=("Agent", "size"),
+    Rated=("Satisfied", "count"),
     CSAT=("Satisfied", "mean"),
     Handle=("Handle_min", "mean"),
     SLA=("In_SLA", "mean"),
 )
-st.dataframe(table.style.format({"CSAT": "{:.0%}", "Handle": "{:.1f} min", "SLA": "{:.0%}"}))
+st.dataframe(table.style.format({"CSAT": "{:.0%}", "Handle": "{:.1f} min", "SLA": "{:.0%}"}, na_rep="-"))

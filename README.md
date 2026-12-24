@@ -7,7 +7,7 @@ An interactive customer-service dashboard built with Python and Streamlit. Uploa
 ## What it does
 - Accepts your own CSV, checks its columns, and reports how many invalid rows were skipped
 - Filters by channel and date, with an adjustable SLA target
-- Shows tickets, CSAT, average handle time and the share of replies within SLA
+- Shows tickets, CSAT, the share of tickets rated, average handle time and the share of replies within SLA
 - Points out the channel with the lowest CSAT
 - Breaks results down by channel, contact reason and agent
 
@@ -20,7 +20,7 @@ An interactive customer-service dashboard built with Python and Streamlit. Uploa
 | Reason | Why the customer contacted you |
 | Reply_min | Minutes until the first reply |
 | Handle_min | Minutes spent handling the ticket |
-| CSAT | Customer rating from 1 to 5 |
+| CSAT | Customer rating from 1 to 5, blank if the customer did not rate |
 
 The app has a button to download an example file. Do not upload customer details or confidential company data.
 
@@ -37,7 +37,8 @@ Overall, 93% of replies were within the 60-minute SLA, which looks healthy. Spli
 In this data, channels with slower replies have lower CSAT.
 
 ## Definitions
-- CSAT: share of tickets rated 4 or 5 out of 5
+- CSAT: share of rated tickets that scored 4 or 5 out of 5. Unrated tickets still count in every other metric
+- Tickets rated: share of tickets that have a CSAT rating
 - SLA: first reply within the target time, 60 minutes by default
 
 ## How to run
